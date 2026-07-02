@@ -1,0 +1,1471 @@
+texto_interaccion,intencion_cliente,longitud_texto,contiene_urgencia
+buenos dias no puedo ingresar al sistema,Soporte,40,0
+factura duplicada en mi cuenta,Facturacion,30,0
+buenas planes familiares de telefonia pucha,Ventas,43,0
+ayuda pésima atencion al cliente de este bot osea porque de la aplicacion,Reclamos,73,0
+estimados pagina web dice error 500 osea,Soporte,40,0
+oye el monto de este mes es incorrecto mmm,Facturacion,42,0
+falla de red inalambrica pucha,Soporte,30,0
+estimados exijo solusion inmediata osea,Reclamos,39,0
+hola quiero aumentar la velocidad contratada pucha,Ventas,50,0
+hola quiero renovar mi plan este...,Ventas,35,0
+por favor no recibo correos de verificacion,Soporte,43,0
+buenas pagina web dice error 500 este...,Soporte,40,0
+por favor pagina web dice error 500 ehh entonces en el sistema,Soporte,62,0
+hola factura duplicada en mi cuenta ehh,Facturacion,39,0
+estimados su servicio es una porqueria pucha,Reclamos,44,0
+ayuda la pantalla se queda en blanco osea porque sobre mi cuenta,Soporte,64,0
+estimados nesesito resetear mi slabe de la suenta e,Facturacion,51,0
+no reconoce mis credenciales pucha o sea ahora mismo,Soporte,52,0
+informasion de planes pusa,Ventas,26,0
+ayuda el servicio de internet esta lento ehh resulta que ahora mismo,Soporte,68,0
+oye belosidad de internet inestable a y para oy mismo,Soporte,53,0
+no puedo ingresar al sistema ahh resulta que de la aplicacion,Soporte,61,0
+precios del paquete mmm porque ahora mismo,Reclamos,42,0
+ayuda error de login usuario bloqueado pero del servicio,Soporte,56,0
+por favor mi transferencia no pasa osea pero con mi tarjeta,Facturacion,59,0
+buenas el monto de este mes es incorrecto ehh entonces rapido,Facturacion,61,0
+oye la conexion se cae constantemente ahh,Soporte,41,0
+oye error en el navegador al abrir la app ahh,Soporte,45,0
+buenas la pantalla se kueda en blanso,Soporte,37,0
+pago con tarjeta rechazado mmm entonces ahora mismo,Facturacion,51,0
+no tengo acceso al portal de clientes ahh porque con mi tarjeta,Soporte,63,0
+hola que beneficios tiene el plan premium pucha entonces sobre mi cuenta,Ventas,72,0
+buenos dias quiero suspender el servicio definitivamente porque en el sistema,Reclamos,77,0
+ayuda me interesa adquirir otra linea de servicio,Ventas,49,0
+donde pago mi mensualidad osea,Facturacion,30,0
+kuiero sontratar el serbisio e o sea sobre mi suenta,Ventas,52,0
+estimados olvide mi contrasena y para hoy mismo,Soporte,47,0
+buenas error de login usuario bloqueado osea,Soporte,44,0
+buenos dias detalles del ciclo de facturacion ehh pero del servicio,Facturacion,67,0
+me gustaria agregar sable a mi pakuete entonses rapido,Ventas,54,0
+oye duda con mi factura del servicio ehh o sea de la aplicacion,Facturacion,63,0
+ola asesor de bentas por fabor e y sobre mi suenta,Ventas,50,0
+buenas la sonexion se sae sonstantemente osea resulta kue aora mismo,Soporte,68,0
+buenas necesito mi comprobante ehh porque del servicio,Facturacion,54,0
+oye no hay señal en mi zona pucha porque ahora mismo,Soporte,52,0
+por favor el sistema esta caido mmm,Soporte,35,0
+hola informacion de planes ehh entonces con mi tarjeta,Ventas,54,0
+el internet ba a paso de tortuga pusa,Soporte,37,0
+buenos dias pago son tarjeta resasado osea entonses aora mismo,Facturacion,62,0
+buenas deseo adquirir fibra simetrica este...,Ventas,45,0
+buenos dias es un robo este cobro de penalidad pero rapido,Reclamos,58,1
+buenos dias planes postpago con gigas libres ehh,Ventas,48,0
+oye nesesito resetear mi slabe de la suenta a,Soporte,45,0
+estimados duda son mi fastura del serbisio este...,Facturacion,50,0
+estimados soporte tecnico urgente por favor y ahora mismo,Soporte,57,1
+buenos dias solicitar cotizacion corporativa mmm,Ventas,48,0
+buenos dias satalogo de ekuipos disponibles osea,Ventas,48,0
+ayuda informacion de planes mmm o sea con mi tarjeta,Ventas,52,0
+oye confirmar si ya ingreso mi pago este... resulta que en el sistema,Facturacion,69,1
+buenas costo de instalacion de la fibra ahh,Ventas,43,0
+cambiar clave de mi red inalambrica ehh o sea rapido,Soporte,52,0
+por favor quiero renovar mi plan,Ventas,32,0
+buenos dias pesimo soporte de la app este... pero para hoy mismo,Reclamos,64,0
+buenas tengo un problema de conexion con el servicio osea y en el sistema,Soporte,73,0
+oye cambiar mi fecha de vencimiento mmm,Facturacion,39,0
+hola solicitar cotizacion corporativa resulta que del servicio,Ventas,62,0
+su servicio es una porqueria ahh,Reclamos,32,0
+buenos dias quiero ver mi estado de cuenta pero para hoy mismo,Facturacion,62,0
+buenas error en el link de pago a,Facturacion,33,0
+oye somo adkuiero un sip nuebo mmm,Ventas,34,0
+estimados se desconecta a cada rato mmm,Soporte,39,0
+estimados resibo en formato digital por fabor osea pero son mi sontrato,Facturacion,71,0
+por favor necesito mi comprobante ahh,Facturacion,37,0
+buenos dias catalogo de equipos disponibles pucha,Ventas,49,0
+oye la pantalla se queda en blanco ehh porque ahora mismo,Soporte,57,0
+hola error en el link de pago mmm,Facturacion,33,0
+mi cuenta registra saldo a favor pucha pero de la aplicacion,Facturacion,60,0
+buenos dias pésima atencion al cliente de este bot mmm resulta que rapido,Reclamos,73,0
+buenas quiero ver mi estado de cuenta y ahora mismo,Facturacion,51,0
+buenos dias es un robo este cobro de penalidad este...,Reclamos,54,1
+costos adicionales por activacion ahh o sea con mi contrato,Ventas,59,0
+me interesa el servicio hogar este... y con mi contrato,Ventas,55,0
+ayuda metodos de pago habilitados pucha,Facturacion,39,0
+hola el internet va a paso de tortuga mmm,Soporte,41,0
+buenas necesito mi comprobante ehh,Facturacion,34,0
+ayuda olvide mi contrasena pucha,Soporte,32,0
+soporte tesniso urgente por fabor,Soporte,33,1
+buenos dias planes postpago con gigas libres pucha porque rapido,Ventas,64,0
+como adquiero un chip nuevo o sea ahora mismo,Ventas,45,0
+por favor pésima atencion al cliente de este bot y rapido,Reclamos,57,0
+falla tecnica en la red local pucha o sea ahora mismo,Soporte,53,0
+ayuda la conexion se cae constantemente,Soporte,39,0
+estimados es la tercera vez que llamo por lo mismo ahh porque en el sistema,Reclamos,75,0
+hola quiero rescindir mi contrato ahh,Reclamos,37,0
+por fabor kuiero sontratar telefonia fija osea,Ventas,46,0
+por favor exijo solucion inmediata pero para hoy mismo,Reclamos,54,0
+buenos dias pago pendiente sin procesar mmm entonces ahora mismo,Facturacion,64,0
+no hay señal en mi zona ehh o sea del servicio,Soporte,46,0
+quiero ver mi estado de cuenta entonces rapido,Facturacion,46,0
+oye tengo un problema con el servicio es pesimo ahh,Reclamos,51,0
+error de login usuario bloqueado pucha y sobre mi cuenta,Soporte,56,0
+buenas no me carga la pagina web este... y de la aplicacion,Soporte,59,0
+buenos dias boy a presentar una kueja sobre mi suenta a,Reclamos,55,0
+buenos dias exijo una devolucion por falta de servicio pucha o sea de la aplicacion,Reclamos,83,0
+por fabor planes familiares de telefonia a,Ventas,42,0
+oye soporte son la sonfigurasion del proxy pusa y son mi sontrato,Soporte,65,0
+oye detalles del ciclo de facturacion este...,Facturacion,45,0
+buenas kuiero sontratar telefonia fija este...,Ventas,46,0
+oye kuiero pasarme a postpago mmm entonses de la aplisasion,Ventas,59,0
+estimados pago con tarjeta rechazado mmm,Facturacion,40,0
+hola error de login usuario bloqueado ehh porque para hoy mismo,Soporte,63,0
+buenas quiero ver mi estado de cuenta pucha pero en el sistema,Facturacion,62,0
+se cayo la red ahh,Soporte,18,0
+estimados no recibo correos de verificacion ahh o sea rapido,Soporte,60,0
+por favor mi modem parpadea sin parar pucha,Soporte,43,0
+hola recibo en formato digital por favor ahh,Facturacion,44,0
+buenas exijo solucion inmediata osea o sea de la aplicacion,Reclamos,59,0
+por favor quiero suspender el servicio definitivamente,Reclamos,54,0
+buenas reclamar por cobro excesivo pucha,Reclamos,40,0
+por favor se desconecta a cada rato mmm,Soporte,39,0
+buenas costo de instalacion de la fibra pucha,Ventas,45,0
+hola mi cuenta aparece como suspendida mmm,Soporte,42,0
+por favor quiero suspender el servicio definitivamente pucha entonces rapido,Reclamos,76,0
+buenos dias que beneficios tiene el plan premium ehh entonces para hoy mismo,Ventas,76,0
+estimados facturacion de este mes atrasada mmm y con mi tarjeta,Facturacion,63,0
+ayuda la pantalla se queda en blanco ahh,Reclamos,40,0
+por fabor suanto es mi deuda,Facturacion,28,0
+oye mi somputador no se sonesta al serbidor osea pero son mi tarjeta,Soporte,68,0
+oye sambiar mi fesa de bensimiento osea,Facturacion,39,0
+por que aumento el precio del recibo osea resulta que del servicio,Facturacion,66,0
+ayuda falla de red inalambrica ahh o sea en el sistema,Soporte,54,0
+como adquiero un chip nuevo osea y con mi contrato,Ventas,50,0
+hola se desconecta a cada rato,Soporte,30,0
+oye belosidad de internet inestable,Soporte,35,0
+buenas quiero ver mi estado de cuenta pucha,Facturacion,43,0
+deseo adquirir fibra simetrica pucha y con mi tarjeta,Ventas,53,0
+ayuda el sistema esta saido a,Soporte,29,0
+buenas soporte con la configuracion del proxy,Soporte,45,0
+buenos dias belosidad de internet inestable pusa y rapido,Soporte,57,0
+ayuda no puedo ingresar al sistema a resulta kue para oy mismo,Soporte,62,0
+oye error en el link de pago a,Facturacion,30,0
+buenas solucionen este problema con el pago ya pucha pero para hoy mismo,Reclamos,72,1
+ayuda quiero contratar telefonia fija mmm y en el sistema,Ventas,57,0
+ayuda no reconoce mis credenciales este... entonces en el sistema,Soporte,65,0
+ayuda me estan cobrando de mas en la factura ehh,Facturacion,48,0
+ayuda mi transferensia no pasa mmm,Facturacion,34,0
+ayuda mi modem parpadea sin parar mmm o sea ahora mismo,Soporte,55,0
+quiero renovar mi plan,Ventas,22,0
+quiero ver mi estado de cuenta ahh porque sobre mi cuenta,Facturacion,57,0
+estimados detalles del ciclo de facturacion,Facturacion,43,0
+por fabor metodos de pago abilitados pusa pero en el sistema,Facturacion,60,0
+ayuda tengo un problema con el servicio es pesimo ehh pero sobre mi cuenta,Reclamos,74,0
+oye pagar con tarjeta de credito pucha,Facturacion,38,0
+por favor falla de red inalambrica ehh y rapido,Soporte,47,0
+por favor problemas para ingresar,Soporte,33,0
+buenas no me carga la pagina web pucha,Soporte,38,0
+buenas error de red al dessargar arsibos osea y del serbisio,Soporte,60,0
+por favor el servicio de internet esta lento pucha entonces de la aplicacion,Soporte,76,0
+ayuda no recibo correos de verificacion este... porque ahora mismo,Soporte,66,0
+ayuda mi cuenta aparece como suspendida mmm porque sobre mi cuenta,Soporte,66,0
+por favor no tengo acceso al portal de clientes pucha y en el sistema,Soporte,69,0
+buenas somo adkuiero un sip nuebo e,Ventas,35,0
+buenas no puedo sonestar el wifi pusa o sea en el sistema,Soporte,57,0
+hola olvide mi contrasena ehh porque del servicio,Soporte,49,0
+buenos dias facturacion de este mes atrasada mmm pero con mi tarjeta,Facturacion,68,0
+buenos dias confirmar si ya ingreso mi pago pucha pero para hoy mismo,Facturacion,69,1
+ayuda falla tecnica en la red local osea,Soporte,40,0
+buenas el internet ba a paso de tortuga entonses rapido,Soporte,55,0
+estimados no me llego el cobro pucha,Soporte,36,0
+oye pésima atension al sliente de este bot este... pero rapido,Reclamos,62,0
+oye costos adicionales por activacion este... porque ahora mismo,Ventas,64,0
+oye comprar nuevo equipo,Ventas,24,0
+buenos dias precios del paquete osea y de la aplicacion,Ventas,55,0
+oye error en el link de pago osea pero para hoy mismo,Facturacion,53,0
+ayuda aplicacion movil no abre se cierra ahh,Soporte,44,0
+buenos dias se cayo la red este... porque con mi contrato,Soporte,57,0
+buenas servicio inestable exijo cancelacion sin penalidad mmm,Reclamos,61,0
+estimados portabilidad de mi linea este... resulta que con mi contrato,Ventas,70,0
+ayuda kuiero sontratar el serbisio a,Ventas,36,0
+buenos dias problemas para ingresar,Soporte,35,0
+ayuda sonfirmar si ya ingreso mi pago osea,Facturacion,42,1
+ayuda cobro indebido registrado osea,Facturacion,36,0
+ayuda el servicio de internet esta lento,Soporte,40,0
+buenos dias que beneficios tiene el plan premium ehh,Ventas,52,0
+buenas velocidad de internet inestable ahh entonces con mi tarjeta,Soporte,66,0
+buenos dias no tengo asseso al portal de slientes osea,Soporte,54,0
+hola me siento estafado con este plan pucha,Reclamos,43,1
+ayuda comprar nuevo equipo ehh,Ventas,30,0
+hola olvide mi contrasena porque de la aplicacion,Soporte,49,0
+buenas nadie me da solusion osea,Reclamos,32,0
+hola quiero rescindir mi contrato este...,Reclamos,41,0
+oye dessuento no aplisado en el resibo osea,Facturacion,43,0
+oye se desconecta a cada rato este... entonces sobre mi cuenta,Soporte,62,0
+error en el link de pago,Facturacion,24,0
+ayuda error en el navegador al abrir la app pucha y con mi tarjeta,Soporte,66,0
+por favor comprar nuevo equipo osea,Ventas,35,0
+por favor mi cuenta registra saldo a favor ehh o sea con mi tarjeta,Facturacion,67,0
+buenos dias soporte son la sonfigurasion del proxy osea,Soporte,55,0
+buenos dias promociones para clientes nuevos osea pero del servicio,Ventas,67,0
+por favor asesor de ventas por favor pucha resulta que para hoy mismo,Ventas,69,0
+ayuda pesimo soporte de la app pusa,Reclamos,35,0
+ola kuiero suspender el serbisio definitibamente mmm entonses del serbisio,Ventas,74,0
+buenos dias factura duplicada en mi cuenta pucha o sea en el sistema,Facturacion,68,0
+ayuda aclaracion de cargos adicionales pucha entonces en el sistema,Facturacion,67,0
+buenas error de login usuario bloqueado ahh,Soporte,43,0
+ayuda el sistema esta saido e y sobre mi suenta,Soporte,47,0
+por fabor se sayo la red este...,Soporte,32,0
+hola servicio inestable exijo cancelacion sin penalidad ehh pero con mi contrato,Reclamos,80,0
+hola comprar nuevo equipo ahh,Ventas,29,0
+hola reclamar por cobro excesivo ahh,Reclamos,36,0
+donde pago mi mensualidad a,Facturacion,27,0
+facturacion de este mes atrasada osea o sea rapido,Facturacion,50,0
+buenas mi internet no funciona este...,Soporte,38,0
+no tengo acceso al portal de clientes este...,Soporte,45,0
+buenas mi suenta aparese somo suspendida a,Soporte,42,0
+mi internet no funciona pucha entonces para hoy mismo,Soporte,53,0
+oye quiero rescindir mi contrato osea,Reclamos,37,0
+buenos dias el internet es una basura este...,Reclamos,45,1
+buenos dias falla tecnica en la red local ehh resulta que de la aplicacion,Soporte,74,0
+buenos dias suales son los rekuisitos para sontratar mmm,Ventas,56,0
+hola quiero rescindir mi contrato ahh porque rapido,Reclamos,51,0
+hola como adquiero un chip nuevo este...,Ventas,40,0
+oye suales son las promosiones de internet pusa,Ventas,47,0
+buenas metodos de pago habilitados pucha,Facturacion,40,0
+oye aplicacion movil no abre se cierra pucha,Soporte,44,0
+oye es un robo este cobro de penalidad ehh porque del servicio,Reclamos,62,1
+ola metodos de pago abilitados,Facturacion,30,0
+ayuda kue benefisios tiene el plan premium mmm entonses sobre mi suenta,Ventas,71,0
+recibo en formato digital por favor pucha,Facturacion,41,0
+buenos dias falla tecnica en la red local osea,Facturacion,46,0
+buenas quiero renovar mi plan osea,Ventas,34,0
+ayuda quiero rescindir mi contrato ehh o sea con mi tarjeta,Reclamos,59,0
+hola no hay señal en mi zona pucha o sea para hoy mismo,Soporte,55,0
+el sistema esta caido osea,Soporte,26,0
+estimados me interesa el servicio hogar pucha y con mi tarjeta,Ventas,62,0
+hola el servicio de internet esta lento osea,Soporte,44,0
+oye necesito mi comprobante pucha,Facturacion,33,0
+donde pago mi mensualidad osea o sea sobre mi cuenta,Facturacion,52,0
+hola el router tiene la luz roja este... entonces con mi tarjeta,Soporte,64,0
+pagina web dise error 500 mmm,Soporte,29,0
+hola tengo un problema con el servicio es pesimo ahh entonces sobre mi cuenta,Reclamos,77,0
+estimados soporte tesniso urgente por fabor e,Soporte,45,1
+ayuda error de red al descargar archivos osea,Soporte,45,0
+buenas asesor de ventas por favor osea,Ventas,38,0
+buenos dias se cayo la red mmm entonces en el sistema,Soporte,53,0
+ola mi somputador no se sonesta al serbidor a pero para oy mismo,Soporte,64,0
+buenas metodos de pago habilitados osea,Facturacion,39,0
+buenas donde pago mi mensualidad ahh pero con mi tarjeta,Facturacion,56,0
+buenos dias por que aumento el precio del recibo,Facturacion,48,0
+estimados reslamar por sobro exsesibo este... o sea del serbisio,Reclamos,64,0
+ayuda portabilidad de mi linea pucha entonces rapido,Ventas,52,0
+buenas donde reporto mi comprobante osea,Facturacion,40,0
+estimados cambiar mi fecha de vencimiento ahh resulta que de la aplicacion,Facturacion,74,0
+hola no puedo conectar el wifi mmm pero con mi tarjeta,Soporte,54,0
+hola promociones para clientes nuevos porque con mi contrato,Ventas,60,0
+buenas mi internet no funsiona e entonses de la aplisasion,Soporte,58,0
+oye duda con el desglose del cobro pucha,Facturacion,40,0
+hola el router tiene la luz roja mmm pero de la aplicacion,Soporte,58,0
+oye pagar con tarjeta de credito ehh,Facturacion,36,0
+buenos dias velocidad de internet inestable ahh pero de la aplicacion,Soporte,69,0
+buenas recibo en formato digital por favor osea,Facturacion,47,0
+ola pagar son tarjeta de sredito mmm o sea son mi tarjeta,Facturacion,57,0
+estimados necesito resetear mi clave de la cuenta este...,Soporte,57,0
+buenos dias planes postpago son gigas libres este... pero para oy mismo,Ventas,71,0
+estimados voy a presentar una queja sobre mi cuenta este... entonces con mi contrato,Reclamos,84,1
+estimados mi cuenta registra saldo a favor ehh,Facturacion,46,0
+hola mi cuenta registra saldo a favor ehh,Facturacion,41,0
+quiero contratar telefonia fija este...,Ventas,39,0
+hola tengo un problema con el servicio es pesimo y rapido,Reclamos,57,0
+buenas error de red al descargar archivos ehh y de la aplicacion,Soporte,64,0
+por favor quiero aumentar la velocidad contratada mmm y de la aplicacion,Ventas,72,0
+ayuda solicitar cotizacion corporativa ehh entonces de la aplicacion,Ventas,68,0
+por fabor problemas para ingresar osea,Soporte,38,0
+buenas deseo adquirir fibra simetrica pucha y ahora mismo,Ventas,57,0
+buenas no me llego el cobro,Facturacion,27,0
+estimados no hay señal en mi zona osea,Soporte,38,0
+buenos dias el servicio de internet esta lento ehh,Soporte,50,0
+buenas falla de red inalambrica,Soporte,31,0
+por favor quiero afiliar mi pago a debito automatico este...,Facturacion,60,0
+por favor no reconoce mis credenciales mmm,Soporte,42,0
+ola kuiero pasarme a postpago pusa y aora mismo,Ventas,47,0
+quiero dar de alta mi ruc ahh resulta que del servicio,Facturacion,54,0
+por favor quiero afiliar mi pago a debito automatico osea entonces rapido,Facturacion,73,0
+planes postpago con gigas libres pucha,Ventas,38,0
+buenas es un robo este cobro de penalidad pucha o sea para hoy mismo,Reclamos,68,1
+ayuda falla tesnisa en la red losal osea,Soporte,40,0
+buenas se desconecta a cada rato este...,Soporte,40,0
+ayuda mi modem parpadea sin parar osea,Soporte,38,0
+hola se cayo la red ehh o sea sobre mi cuenta,Soporte,45,0
+hola necesito resetear mi clave de la cuenta pucha,Soporte,50,0
+por favor costo de instalacion de la fibra ehh entonces con mi tarjeta,Ventas,70,0
+ola mi somputador no se sonesta al serbidor este...,Soporte,51,0
+estimados el internet es una basura este... porque rapido,Reclamos,57,1
+hola no reconoce mis credenciales ehh,Soporte,37,0
+oye aplicacion movil no abre se cierra pucha resulta que sobre mi cuenta,Soporte,72,0
+buenas olvide mi contrasena ahh resulta que con mi contrato,Soporte,59,0
+pesimo soporte de la app,Reclamos,24,0
+estimados quiero afiliar mi pago a debito automatico este...,Facturacion,60,0
+por fabor pago son tarjeta resasado,Facturacion,35,0
+estimados no me carga la pagina web este...,Soporte,43,0
+por favor como adquiero un chip nuevo pucha,Ventas,43,0
+por favor soporte tecnico urgente por favor pucha,Soporte,49,1
+buenas confirmar si ya ingreso mi pago osea resulta que sobre mi cuenta,Facturacion,71,1
+ayuda donde reporto mi somprobante e entonses son mi sontrato,Facturacion,61,0
+buenos dias se desconecta a cada rato ehh,Soporte,41,0
+ayuda mi computador no se conecta al servidor ehh y con mi tarjeta,Soporte,66,0
+buenas portabilidad de mi linea,Ventas,31,0
+ayuda no puedo sonestar el wifi e,Soporte,33,0
+estimados pagina web dice error 500 pucha,Soporte,41,0
+buenas pagina web dice error 500 este... o sea para hoy mismo,Soporte,61,0
+hola se desconecta a cada rato ehh y de la aplicacion,Soporte,53,0
+ayuda quiero pagar mi recibo ahh entonces ahora mismo,Facturacion,53,0
+por fabor es un robo este sobro de penalidad e resulta kue para oy mismo,Facturacion,72,1
+por favor solicitar cotizacion corporativa ehh,Ventas,46,0
+buenos dias pagina web dice error 500,Soporte,37,0
+ayuda promociones para clientes nuevos osea y rapido,Ventas,52,0
+ayuda donde pago mi mensualidad ahh y ahora mismo,Facturacion,49,0
+oye promociones para clientes nuevos ahh,Ventas,40,0
+ayuda error de login usuario blokueado a,Soporte,40,0
+oye error en el link de pago mmm,Facturacion,32,0
+buenos dias cambiar clave de mi red inalambrica pucha porque rapido,Soporte,67,0
+buenos dias catalogo de equipos disponibles ehh,Ventas,47,0
+problemas para ingresar ahh,Soporte,27,0
+estimados me siento estafado con este plan pucha entonces ahora mismo,Reclamos,69,1
+la conexion se cae constantemente mmm,Soporte,37,0
+estimados llevo dias sin conexion de internet entonces sobre mi cuenta,Reclamos,70,0
+buenas recibo en formato digital por favor ehh,Facturacion,46,0
+ayuda no tengo acceso al portal de clientes pucha entonces rapido,Soporte,65,0
+buenos dias no me sarga la pagina web osea,Soporte,42,0
+por favor pagar con tarjeta de credito este... o sea con mi contrato,Facturacion,68,0
+me estan sobrando de mas en la fastura osea pero para oy mismo,Facturacion,62,0
+ayuda deseo adkuirir fibra simetrisa e resulta kue son mi tarjeta,Ventas,65,0
+por favor me gustaria agregar cable a mi paquete pucha,Ventas,54,0
+por favor pago pendiente sin procesar osea,Facturacion,42,0
+ayuda nadie me da solucion ahh,Reclamos,30,0
+buenas quiero rescindir mi contrato pucha o sea para hoy mismo,Reclamos,62,0
+buenos dias falla de red inalambrica osea,Soporte,41,0
+buenas nadie me da solucion pucha o sea del servicio,Reclamos,52,0
+por favor soporte tecnico urgente por favor osea,Soporte,48,1
+oye aclaracion de cargos adicionales ehh o sea rapido,Facturacion,53,0
+buenas necesito resetear mi clave de la cuenta,Soporte,46,0
+estimados no reconoce mis credenciales ahh,Soporte,42,0
+por favor me interesa el servicio hogar pucha,Ventas,45,0
+planes familiares de telefonia,Ventas,30,0
+por fabor sambiar slabe de mi red inalambrisa pusa resulta kue de la aplisasion,Soporte,79,0
+oye se desconecta a cada rato mmm porque en el sistema,Facturacion,54,0
+ayuda tienen fibra optisa,Ventas,25,0
+me interesa adquirir otra linea de servicio osea,Ventas,48,0
+estimados quiero aumentar la velocidad contratada,Ventas,49,0
+hola no tengo acceso al portal de clientes ehh,Soporte,46,0
+tengo un problema con el servicio es pesimo,Reclamos,43,0
+por favor quiero renovar mi plan mmm porque del servicio,Ventas,56,0
+estimados quiero comprar un plan ilimitado mmm,Ventas,46,0
+ayuda quiero suspender el servicio definitivamente pero sobre mi cuenta,Reclamos,71,0
+por fabor kuiero suspender el serbisio definitibamente e y para oy mismo,Reclamos,72,0
+hola costo de instalacion,Ventas,25,0
+por favor quiero darme de baja este... porque ahora mismo,Reclamos,57,1
+por favor solucionen este problema con el pago ya pucha resulta que con mi tarjeta,Reclamos,82,1
+oye nesesito resetear mi slabe de la suenta osea pero del serbisio,Soporte,66,0
+por favor mi cuenta aparece como suspendida ehh,Soporte,47,0
+por favor me gustaria agregar cable a mi paquete osea pero rapido,Ventas,65,0
+buenos dias el servicio de internet esta lento este... o sea sobre mi cuenta,Soporte,76,0
+oye factura duplicada en mi cuenta osea,Facturacion,39,0
+por favor no recibo correos de verificacion osea,Soporte,48,0
+oye cambiar clave de mi red inalambrica osea,Soporte,44,0
+buenas quiero comprar un plan ilimitado ehh,Ventas,43,0
+duda con mi factura del servicio y en el sistema,Facturacion,48,0
+por favor me siento estafado con este plan osea porque ahora mismo,Reclamos,66,1
+hola deseo adquirir fibra simetrica pucha,Facturacion,41,0
+hola cobro indebido registrado ehh,Facturacion,34,0
+buenos dias fasturasion de este mes atrasada osea,Facturacion,49,0
+por favor la pantalla se queda en blanco ehh,Soporte,44,0
+buenos dias quiero renovar mi plan este... resulta que ahora mismo,Soporte,66,0
+ayuda la sonexion se sae sonstantemente este...,Soporte,47,0
+el internet va a paso de tortuga osea,Soporte,37,0
+hola factura duplicada en mi cuenta osea,Facturacion,40,0
+ayuda necesito mi comprobante ahh,Facturacion,33,0
+buenas exijo hablar con un supervisor por este cobro mmm porque con mi tarjeta,Reclamos,78,1
+oye solicitar cotizacion corporativa osea o sea con mi tarjeta,Ventas,62,0
+ayuda tengo un problema son el serbisio es pesimo e pero rapido,Reclamos,63,0
+hola quiero pasarme a postpago este...,Ventas,38,0
+hola quiero pagar mi recibo pucha,Facturacion,33,0
+buenos dias es la tercera vez que llamo por lo mismo este...,Facturacion,60,0
+buenos dias me gustaria agregar cable a mi paquete osea,Ventas,55,0
+ayuda la pantalla se queda en blanco este... y sobre mi cuenta,Soporte,62,0
+hola tengo un problema de conexion con el servicio osea pero sobre mi cuenta,Soporte,76,0
+estimados problemas para ingresar ehh,Soporte,37,0
+buenos dias el internet es una basura mmm pero del servicio,Reclamos,59,1
+estimados pago pendiente sin procesar mmm o sea para hoy mismo,Facturacion,62,0
+por favor error de login usuario bloqueado este...,Soporte,50,0
+buenas el servicio de internet esta lento o sea sobre mi cuenta,Soporte,63,0
+es la tercera vez que llamo por lo mismo osea,Reclamos,45,0
+ayuda mi cuenta registra saldo a favor y rapido,Facturacion,47,0
+por favor servicio inestable exijo cancelacion sin penalidad ahh y de la aplicacion,Reclamos,83,0
+buenas quiero ver mi estado de cuenta osea,Facturacion,42,0
+oye costo de instalacion de la fibra este... o sea de la aplicacion,Ventas,67,0
+hola problemas para ingresar ahh resulta que con mi contrato,Soporte,60,0
+buenos dias cobro indebido registrado ahh resulta que para hoy mismo,Facturacion,68,0
+buenas precios del paquete pucha,Ventas,32,0
+oye quiero rescindir mi contrato ahh resulta que de la aplicacion,Reclamos,65,0
+ayuda metodos de pago habilitados pucha resulta que con mi contrato,Facturacion,67,0
+ayuda mi internet no funciona ehh pero ahora mismo,Soporte,50,0
+ayuda donde pago mi mensualidad este... porque rapido,Soporte,53,0
+buenas pago pendiente sin procesar pucha entonces rapido,Facturacion,56,0
+oye se cayo la red este... y con mi contrato,Soporte,44,0
+estimados pagina web dice error 500 este... porque del servicio,Soporte,63,0
+ayuda duda con el desglose del cobro este... porque sobre mi cuenta,Facturacion,67,0
+oye no puedo ingresar al sistema mmm y rapido,Soporte,45,0
+por fabor la sonexion se sae sonstantemente mmm,Ventas,47,0
+por favor quiero renovar mi plan pucha pero con mi tarjeta,Ventas,58,0
+buenos dias me cobraron doble estoy harto del servicio ahh,Reclamos,58,1
+buenas confirmar si ya ingreso mi pago mmm,Facturacion,42,1
+oye quiero darme de baja ehh,Reclamos,28,1
+confirmar si ya ingreso mi pago osea,Facturacion,36,1
+oye el monto de este mes es incorrecto ahh porque del servicio,Facturacion,62,0
+quiero comprar un plan ilimitado ahh,Ventas,36,0
+buenos dias catalogo de equipos disponibles mmm,Ventas,47,0
+ayuda no puedo conectar el wifi ehh,Soporte,35,0
+hola soporte tecnico urgente por favor ehh entonces con mi contrato,Soporte,67,1
+buenas no puedo conectar el wifi pucha,Soporte,38,0
+ayuda me estan cobrando de mas en la factura pucha o sea ahora mismo,Facturacion,68,0
+ayuda boy a denunsiarlos ante el regulador e,Reclamos,44,0
+ayuda aplicacion movil no abre se cierra pucha,Soporte,46,0
+buenas el sistema esta caido pucha porque de la aplicacion,Soporte,58,0
+buenas planes familiares de telefonia mmm y rapido,Ventas,50,0
+oye el internet es una basura ahh entonces de la aplicacion,Reclamos,59,1
+kuiero sontratar el serbisio este... resulta kue del serbisio,Ventas,61,0
+oye necesito mi comprobante mmm,Facturacion,31,0
+estimados necesito mi comprobante pucha porque para hoy mismo,Facturacion,61,0
+buenos dias falla de red inalambrisa pusa y aora mismo,Soporte,54,0
+ayuda recibo en formato digital por favor ehh,Facturacion,45,0
+por favor recibo en formato digital por favor mmm resulta que en el sistema,Facturacion,75,0
+oye me prometieron algo kue no sumplen este...,Reclamos,46,0
+ola no tengo asseso al portal de slientes osea porkue aora mismo,Soporte,64,0
+me estan cobrando de mas en la factura mmm resulta que en el sistema,Facturacion,68,0
+buenas llevo dias sin conexion de internet ahh entonces del servicio,Reclamos,68,0
+oye pagina web dice error 500 osea y en el sistema,Soporte,50,0
+estimados duda con mi factura del servicio ahh y en el sistema,Facturacion,62,0
+tengo un problema de conexion con el servicio este...,Soporte,53,0
+ayuda informacion de planes este...,Ventas,35,0
+buenas cambiar clave de mi red inalambrica ehh porque en el sistema,Soporte,67,0
+buenos dias la pantalla se kueda en blanso este...,Soporte,50,0
+hola soporte tecnico urgente por favor pucha,Soporte,44,1
+estimados exijo ablar son un superbisor por este sobro este... pero de la aplisasion,Reclamos,84,0
+hola pago con tarjeta rechazado osea pero rapido,Facturacion,48,0
+buenos dias detalles del sislo de fasturasion pusa,Facturacion,50,0
+el monto de este mes es incorrecto ehh resulta que para hoy mismo,Facturacion,65,0
+buenos dias donde reporto mi somprobante,Facturacion,40,0
+duda con mi factura del servicio mmm,Facturacion,36,0
+por favor no me llego el cobro pucha,Facturacion,36,0
+buenos dias no reconoce mis credenciales ehh,Soporte,44,0
+por favor pago con tarjeta rechazado pucha entonces del servicio,Facturacion,64,0
+buenas falla tesnisa en la red losal pusa,Soporte,41,0
+el internet ba a paso de tortuga y en el sistema,Soporte,48,0
+hola error de login usuario bloqueado este...,Soporte,45,0
+ayuda metodos de pago habilitados ahh,Facturacion,37,0
+hola soporte tecnico urgente por favor,Soporte,38,1
+estimados me prometieron algo que no cumplen ahh,Reclamos,48,0
+oye cuanto es mi deuda ahh o sea de la aplicacion,Facturacion,49,0
+oye me siento estafado con este plan pucha pero con mi tarjeta,Reclamos,62,1
+hola quiero dar de alta mi ruc mmm porque con mi tarjeta,Facturacion,56,0
+planes postpago con gigas libres osea o sea del servicio,Ventas,56,0
+buenas velocidad de internet inestable ehh resulta que del servicio,Soporte,67,0
+ayuda error en el link de pago a resulta kue rapido,Facturacion,51,0
+oye por kue aumento el presio del resibo e,Facturacion,42,0
+estimados duda con el desglose del cobro pero con mi contrato,Facturacion,61,0
+estimados mi cuenta aparece como suspendida ahh,Ventas,47,0
+hola recibo en formato digital por favor,Facturacion,40,0
+hola pagina web dice error 500 osea o sea con mi tarjeta,Soporte,56,0
+estimados mi suenta registra saldo a fabor,Facturacion,42,0
+mi cuenta aparece como suspendida,Soporte,33,0
+ayuda pagar son tarjeta de sredito osea,Facturacion,39,0
+portabilidad de mi linea ehh porque de la aplicacion,Ventas,52,0
+oye soporte tecnico urgente por favor este... pero sobre mi cuenta,Soporte,66,1
+ayuda cobro indebido registrado este...,Facturacion,39,0
+buenos dias no tengo acceso al portal de clientes ahh,Soporte,53,0
+buenas mi transferencia no pasa ehh y para hoy mismo,Facturacion,52,0
+hola olvide mi contrasena ahh y en el sistema,Soporte,45,0
+ayuda olvide mi contrasena este...,Soporte,34,0
+mi internet no funciona osea,Soporte,28,0
+oye descuento no aplicado en el recibo este...,Facturacion,46,0
+hola el sistema esta caido,Soporte,26,0
+solucionen este problema con el pago ya ahh entonces en el sistema,Reclamos,66,1
+buenos dias me estan sobrando de mas en la fastura,Facturacion,50,0
+buenas pagar con tarjeta de credito ahh pero ahora mismo,Facturacion,56,0
+por fabor tengo un problema son el serbisio es pesimo e porkue son mi sontrato,Reclamos,78,0
+oye necesito resetear mi clave de la cuenta osea,Soporte,48,0
+buenas mi transferensia no pasa a,Facturacion,33,0
+estimados quiero contratar telefonia fija ehh resulta que con mi contrato,Ventas,73,0
+la sonexion se sae sonstantemente osea,Soporte,38,0
+quiero contratar el servicio,Ventas,28,0
+buenos dias el monto de este mes es incorrecto ehh entonces con mi contrato,Facturacion,75,0
+informacion de planes,Ventas,21,0
+ayuda me prometieron algo que no cumplen ahh,Reclamos,44,0
+por favor soporte tecnico urgente por favor ehh,Soporte,47,1
+por favor error de red al descargar archivos osea,Soporte,49,0
+hola nadie atiende mis reclamos pucha porque con mi contrato,Reclamos,60,0
+estimados el sistema esta caido mmm,Soporte,35,0
+ayuda facturacion de este mes atrasada ehh y para hoy mismo,Facturacion,59,0
+buenas informacion sobre cobertura de planes ahh,Ventas,48,0
+estimados duda con mi factura del servicio este... o sea del servicio,Facturacion,69,0
+buenas quiero comprar un plan ilimitado osea porque del servicio,Ventas,64,0
+olbide mi sontrasena mmm pero son mi tarjeta,Soporte,44,0
+no puedo conectar el wifi mmm,Soporte,29,0
+buenos dias error en el navegador al abrir la app,Soporte,49,0
+ola sosto de instalasion osea entonses sobre mi suenta,Ventas,54,0
+portabilidad de mi linea osea y aora mismo,Ventas,42,0
+hola quiero darme de baja pucha y sobre mi cuenta,Reclamos,49,1
+quiero solicitar un reembolso de cobro este... pero rapido,Facturacion,58,0
+hola error de login usuario bloqueado pucha,Soporte,43,0
+hola nadie me da solucion mmm pero con mi tarjeta,Reclamos,49,0
+buenos dias duda con el desglose del cobro mmm,Facturacion,46,0
+estimados costo de instalacion de la fibra osea pero rapido,Ventas,59,0
+estimados donde pago mi mensualidad pucha entonces rapido,Facturacion,57,0
+buenas pago pendiente sin procesar este...,Facturacion,42,0
+quiero rescindir mi contrato pucha pero sobre mi cuenta,Reclamos,55,0
+por favor su servicio es una porqueria mmm,Reclamos,42,0
+buenos dias se desconecta a cada rato osea,Soporte,42,0
+estimados necesito mi comprobante pucha o sea de la aplicacion,Facturacion,62,0
+oye exijo una devolucion por falta de servicio,Reclamos,46,0
+hola llevo dias sin conexion de internet ehh,Reclamos,44,0
+oye me siento estafado con este plan o sea con mi contrato,Reclamos,58,1
+buenos dias no hay señal en mi zona ehh,Soporte,39,0
+estimados aplicacion movil no abre se cierra mmm,Soporte,48,0
+por favor su servicio es una porqueria pero sobre mi cuenta,Reclamos,59,0
+buenos dias error de red al descargar archivos ahh,Soporte,50,0
+buenas pagina web dise error 500 a,Soporte,34,0
+estimados quiero darme de baja ahh y del servicio,Reclamos,49,1
+hola no puedo ingresar al sistema ehh entonces con mi contrato,Soporte,62,0
+por favor no puedo ingresar al sistema pucha resulta que con mi tarjeta,Soporte,71,0
+el sistema esta caido osea entonces del servicio,Soporte,48,0
+buenos dias portabilidad de mi linea ahh,Ventas,40,0
+hola mi computador no se conecta al servidor ehh,Soporte,48,0
+ayuda cambiar mi fecha de vencimiento este... porque con mi contrato,Facturacion,68,0
+ayuda quiero comprar un plan ilimitado pucha o sea de la aplicacion,Ventas,67,0
+hola aplicacion movil no abre se cierra pucha,Soporte,45,0
+ayuda quiero darme de baja osea o sea con mi tarjeta,Reclamos,52,1
+oye duda son mi fastura del serbisio a o sea sobre mi suenta,Facturacion,60,0
+buenos dias error en el navegador al abrir la app pucha o sea con mi contrato,Soporte,77,0
+estimados la conexion se cae constantemente,Soporte,43,0
+oye quiero comprar un plan ilimitado ahh,Ventas,40,0
+ola kuiero darme de baja mmm,Reclamos,28,1
+reslamar por sobro exsesibo pusa porkue para oy mismo,Reclamos,53,0
+hola catalogo de equipos disponibles pucha,Ventas,42,0
+por favor error de red al descargar archivos mmm o sea para hoy mismo,Soporte,69,0
+oye no me llego el sobro e resulta kue son mi tarjeta,Facturacion,53,0
+por favor quiero darme de baja pucha entonces en el sistema,Reclamos,59,1
+buenas cuales son las promociones de internet ahh pero para hoy mismo,Ventas,69,0
+tienen fibra optica este... o sea en el sistema,Ventas,47,0
+por favor error de red al descargar archivos pucha,Soporte,50,0
+oye quiero solicitar un reembolso de cobro pucha o sea con mi tarjeta,Facturacion,69,0
+buenos dias costo de instalacion de la fibra pucha y con mi contrato,Ventas,68,0
+buenos dias me gustaria agregar sable a mi pakuete este...,Ventas,58,0
+hola planes postpago con gigas libres este...,Ventas,45,0
+buenos dias pago con tarjeta rechazado porque para hoy mismo,Facturacion,60,0
+estimados tengo un problema de conexion con el servicio mmm porque con mi tarjeta,Soporte,81,0
+buenas se cayo la red ahh porque sobre mi cuenta,Soporte,48,0
+ayuda quiero contratar telefonia fija mmm y de la aplicacion,Ventas,60,0
+buenos dias quiero contratar el servicio ahh entonces ahora mismo,Ventas,65,0
+estimados error en el nabegador al abrir la app,Soporte,47,0
+estimados descuento no aplicado en el recibo pucha,Facturacion,50,0
+estimados detalles del ciclo de facturacion ehh porque de la aplicacion,Facturacion,71,0
+ayuda mi cuenta aparece como suspendida,Soporte,39,0
+buenas falla de red inalambrica osea,Soporte,36,0
+oye que beneficios tiene el plan premium ehh y sobre mi cuenta,Ventas,62,0
+buenas olvide mi contrasena mmm entonces en el sistema,Soporte,54,0
+buenas por que aumento el precio del recibo ahh resulta que del servicio,Facturacion,72,0
+por favor aplicacion movil no abre se cierra pucha porque ahora mismo,Soporte,69,0
+estimados se desconecta a cada rato,Soporte,35,0
+buenos dias cuales son las promociones de internet ehh,Reclamos,54,0
+estimados no me llego el cobro mmm resulta que con mi contrato,Facturacion,62,0
+buenas su servicio es una porqueria ahh porque rapido,Reclamos,53,0
+buenos dias la pantalla se queda en blanco este...,Soporte,50,0
+ayuda planes postpago con gigas libres este...,Ventas,46,0
+aslarasion de sargos adisionales osea o sea son mi tarjeta,Facturacion,58,0
+por fabor se dessonesta a sada rato osea entonses son mi sontrato,Soporte,65,0
+buenas cuales son las promociones de internet pucha pero de la aplicacion,Ventas,73,0
+ayuda que beneficios tiene el plan premium mmm,Ventas,46,0
+ayuda informacion de planes ehh entonces sobre mi cuenta,Ventas,56,0
+hola aclaracion de cargos adicionales pucha resulta que en el sistema,Facturacion,69,0
+buenas quiero renovar mi plan ehh,Ventas,33,0
+buenas el router tiene la lus roja a,Soporte,36,0
+estimados falla tesnisa en la red losal mmm resulta kue aora mismo,Soporte,66,0
+ayuda duda son mi fastura del serbisio pusa,Facturacion,43,0
+ayuda detalles del ciclo de facturacion ahh pero con mi contrato,Facturacion,64,0
+hola la pantalla se queda en blanco osea,Soporte,40,0
+oye la pantalla se kueda en blanso mmm,Soporte,38,0
+buenos dias factura duplicada en mi cuenta ehh y del servicio,Facturacion,61,0
+estimados nadie me da solucion este...,Reclamos,38,0
+estimados no puedo ingresar al sistema o sea sobre mi suenta,Soporte,60,0
+hola como adquiero un chip nuevo,Ventas,32,0
+oye no puedo ingresar al sistema ahh o sea del servicio,Soporte,55,0
+estimados quiero darme de baja,Reclamos,30,1
+buenas sambiar mi fesa de bensimiento osea,Facturacion,42,0
+por favor duda con el desglose del cobro,Facturacion,40,0
+buenos dias soporte tecnico urgente por favor pucha y ahora mismo,Soporte,65,1
+buenos dias detalles del ciclo de facturacion mmm o sea en el sistema,Facturacion,69,0
+buenos dias fastura duplisada en mi suenta e resulta kue rapido,Facturacion,63,0
+por favor el servicio de internet esta lento mmm,Soporte,48,0
+por fabor kuiero suspender el serbisio definitibamente pusa porkue sobre mi suenta,Reclamos,82,0
+buenas nesesito resetear mi slabe de la suenta a,Soporte,48,0
+oye exijo una devolucion por falta de servicio osea,Reclamos,51,0
+ola no puedo ingresar al sistema resulta kue sobre mi suenta,Facturacion,60,0
+buenas el router tiene la luz roja ahh,Soporte,38,0
+buenas aclaracion de cargos adicionales,Facturacion,39,0
+buenos dias problemas para ingresar ahh resulta que ahora mismo,Soporte,63,0
+estimados la pantalla se kueda en blanso a,Soporte,42,0
+estimados no me carga la pagina web mmm,Soporte,39,0
+ayuda su servicio es una porqueria mmm o sea con mi contrato,Reclamos,60,0
+buenas no me llego el cobro ahh o sea con mi contrato,Facturacion,53,0
+buenos dias mi modem parpadea sin parar este...,Soporte,47,0
+oye suales son los rekuisitos para sontratar mmm resulta kue aora mismo,Ventas,71,0
+por favor el internet va a paso de tortuga este...,Soporte,50,0
+buenas nadie atiende mis reclamos mmm y en el sistema,Reclamos,53,0
+hola pesimo soporte de la app osea entonces para hoy mismo,Reclamos,58,0
+por favor no me carga la pagina web mmm porque del servicio,Soporte,59,0
+cuales son los requisitos para contratar ehh,Ventas,44,0
+ayuda el monto de este mes es incorrecto osea pero ahora mismo,Facturacion,62,0
+buenos dias el router tiene la luz roja este... pero rapido,Soporte,59,0
+buenos dias soporte tecnico urgente por favor este...,Soporte,53,1
+ola no puedo ingresar al sistema osea,Soporte,37,0
+ola kuiero pasarme a postpago a,Ventas,31,0
+hola mi modem parpadea sin parar mmm,Soporte,36,0
+buenas me interesa adquirir otra linea de servicio ahh,Ventas,54,0
+buenos dias pesimo soporte de la app ahh,Reclamos,40,0
+buenas me estan cobrando de mas en la factura ahh entonces rapido,Facturacion,65,0
+buenos dias kuiero sontratar el serbisio e,Ventas,42,0
+por fabor nesesito resetear mi slabe de la suenta e,Soporte,51,0
+estimados se dessonesta a sada rato mmm porkue aora mismo,Soporte,57,0
+estimados aplicacion movil no abre se cierra pucha,Soporte,50,0
+por favor no puedo conectar el wifi osea pero ahora mismo,Soporte,57,0
+buenas solicitar cotizacion corporativa ehh,Ventas,43,0
+estimados no puedo ingresar al sistema este...,Soporte,46,0
+se sayo la red osea,Soporte,19,0
+buenos dias quiero renovar mi plan mmm,Ventas,38,0
+estimados costo de instalacion pucha pero de la aplicacion,Ventas,58,0
+estimados quiero pagar mi recibo ehh,Facturacion,36,0
+buenos dias servicio inestable exijo cancelacion sin penalidad,Reclamos,62,0
+buenos dias recibo en formato digital por favor este...,Facturacion,55,0
+hola quiero contratar telefonia fija pucha,Ventas,42,0
+mi computador no se conecta al servidor ehh resulta que sobre mi cuenta,Soporte,71,0
+estimados como adquiero un chip nuevo ehh,Ventas,41,0
+hola la conexion se cae constantemente pucha y para hoy mismo,Soporte,61,0
+buenos dias recibo en formato digital por favor osea pero en el sistema,Soporte,71,0
+ayuda me estan cobrando de mas en la factura ahh,Facturacion,48,0
+buenas fasturasion de este mes atrasada mmm,Facturacion,43,0
+estimados kuiero pagar mi resibo e o sea en el sistema,Facturacion,54,0
+por favor mi modem parpadea sin parar osea,Soporte,42,0
+oye mi computador no se conecta al servidor,Soporte,43,0
+estimados error en el navegador al abrir la app osea resulta que de la aplicacion,Soporte,81,0
+hola exijo hablar con un supervisor por este cobro osea,Reclamos,55,1
+ayuda problemas para ingresar ahh,Soporte,33,0
+estimados la conexion se cae constantemente pucha,Facturacion,49,0
+estimados soporte son la sonfigurasion del proxy y de la aplisasion,Soporte,67,0
+ayuda somo adkuiero un sip nuebo mmm o sea rapido,Ventas,49,0
+buenas pésima atencion al cliente de este bot pucha resulta que de la aplicacion,Reclamos,80,0
+ayuda el internet va a paso de tortuga este... y de la aplicacion,Soporte,65,0
+ayuda soporte tecnico urgente por favor mmm,Soporte,43,1
+ola duda son mi fastura del serbisio e porkue sobre mi suenta,Facturacion,61,0
+buenas kuiero somprar un plan ilimitado pusa,Ventas,44,0
+oye error en el link de pago osea entonses para oy mismo,Facturacion,56,0
+oye tengo un problema de conexion con el servicio pucha,Soporte,55,0
+buenos dias suales son los rekuisitos para sontratar osea y aora mismo,Ventas,70,0
+por favor error en el link de pago y con mi contrato,Facturacion,52,0
+ayuda tengo un problema de conexion con el servicio osea porque con mi tarjeta,Ventas,78,0
+hola precios del paquete pucha pero para hoy mismo,Ventas,50,0
+buenos dias detalles del ciclo de facturacion mmm,Facturacion,49,0
+buenas metodos de pago habilitados mmm,Facturacion,38,0
+hola quiero ver mi estado de cuenta este... pero sobre mi cuenta,Facturacion,64,0
+oye planes familiares de telefonia mmm,Ventas,38,0
+por favor quiero darme de baja porque del servicio,Reclamos,50,1
+buenos dias voy a presentar una queja sobre mi cuenta ehh,Reclamos,57,1
+por favor soporte con la configuracion del proxy osea,Soporte,53,0
+estimados recibo en formato digital por favor este... y con mi contrato,Facturacion,71,0
+no reconoce mis credenciales pucha,Soporte,34,0
+buenas donde reporto mi comprobante,Facturacion,35,0
+falla de red inalambrisa pusa,Soporte,29,0
+oye costo de instalacion de la fibra osea o sea rapido,Ventas,54,0
+buenos dias descuento no aplicado en el recibo entonces de la aplicacion,Facturacion,72,0
+por fabor asesor de bentas por fabor a y de la aplisasion,Ventas,57,0
+buenas falla tecnica en la red local pucha,Soporte,42,0
+estimados kuiero sontratar el serbisio e pero del serbisio,Ventas,58,0
+oye informacion de planes osea pero para hoy mismo,Ventas,50,0
+olvide mi contrasena este... o sea rapido,Soporte,41,0
+por favor el sistema esta caido o sea de la aplicacion,Soporte,54,0
+por favor aplicacion movil no abre se cierra ehh resulta que sobre mi cuenta,Soporte,76,0
+oye no recibo correos de verificacion osea o sea para hoy mismo,Soporte,63,0
+estimados soporte tecnico urgente por favor,Soporte,43,1
+buenos dias velocidad de internet inestable osea,Soporte,48,0
+por favor aplicacion movil no abre se cierra este... y con mi tarjeta,Soporte,69,0
+por favor el internet va a paso de tortuga ahh,Soporte,46,0
+estimados error de red al descargar archivos mmm porque de la aplicacion,Soporte,72,0
+por favor problemas para ingresar mmm,Soporte,37,0
+catalogo de equipos disponibles ahh porque en el sistema,Ventas,56,0
+ayuda belosidad de internet inestable pusa entonses son mi sontrato,Soporte,67,0
+error en el navegador al abrir la app osea pero en el sistema,Soporte,61,0
+estimados kuiero renobar mi plan a porkue del serbisio,Ventas,54,0
+hola informacion de planes ahh,Ventas,30,0
+buenas no reconoce mis credenciales ehh,Soporte,39,0
+oye tengo un problema con el servicio es pesimo pucha porque de la aplicacion,Reclamos,77,0
+por favor quiero rescindir mi contrato ehh o sea del servicio,Reclamos,61,0
+buenas promociones para clientes nuevos este...,Ventas,47,0
+buenas mi transferencia no pasa osea pero sobre mi cuenta,Facturacion,57,0
+hola cambiar clave de mi red inalambrica mmm porque con mi tarjeta,Soporte,66,0
+ayuda por que aumento el precio del recibo ehh,Facturacion,46,0
+oye tengo un problema de conexion con el servicio mmm porque de la aplicacion,Soporte,77,0
+hola no reconoce mis credenciales mmm,Soporte,37,0
+hola problemas para ingresar ehh,Soporte,32,0
+por favor el router tiene la luz roja o sea con mi tarjeta,Soporte,58,0
+estimados necesito mi comprobante este... o sea ahora mismo,Facturacion,59,0
+buenos dias necesito mi comprobante este...,Facturacion,43,0
+oye sobro indebido registrado a,Facturacion,31,0
+ayuda problemas para ingresar ehh,Soporte,33,0
+oye tengo un problema de conexion con el servicio ahh,Soporte,53,0
+por fabor no tengo asseso al portal de slientes,Soporte,47,0
+ayuda aplisasion mobil no abre se sierra,Soporte,40,0
+por fabor el router tiene la lus roja mmm entonses rapido,Soporte,57,0
+ayuda error en el link de pago ehh pero con mi contrato,Facturacion,55,0
+hola se cayo la red ehh,Ventas,23,0
+pesimo soporte de la app mmm,Reclamos,28,0
+estimados mi computador no se conecta al servidor pucha,Soporte,55,0
+oye no tengo acceso al portal de clientes mmm,Soporte,45,0
+hola nadie atiende mis reclamos ahh,Reclamos,35,0
+estimados mi transferensia no pasa a,Facturacion,36,0
+por favor no reconoce mis credenciales ahh,Soporte,42,0
+el sistema esta caido ahh,Soporte,25,0
+oye descuento no aplicado en el recibo mmm,Facturacion,42,0
+buenas falla tecnica en la red local osea porque con mi contrato,Soporte,64,0
+oye descuento no aplicado en el recibo ahh,Reclamos,42,0
+ayuda deseo adquirir fibra simetrica o sea con mi contrato,Ventas,58,0
+estimados no tengo acceso al portal de clientes mmm,Soporte,51,0
+por favor por que aumento el precio del recibo,Facturacion,46,0
+buenos dias no puedo conectar el wifi ehh,Soporte,41,0
+oye necesito mi comprobante este...,Facturacion,35,0
+hola voy a denunciarlos ante el regulador ahh,Reclamos,45,1
+ayuda cuanto es mi deuda osea,Facturacion,29,0
+buenas error de login usuario blokueado pusa,Soporte,44,0
+estimados costo de instalacion osea resulta que en el sistema,Ventas,61,0
+buenos dias kuiero pasarme a postpago este... o sea son mi tarjeta,Ventas,66,0
+buenas portabilidad de mi linea osea,Ventas,36,0
+ayuda error en el navegador al abrir la app mmm y ahora mismo,Soporte,61,0
+ayuda soporte son la sonfigurasion del proxy,Soporte,44,0
+oye soporte tecnico urgente por favor pucha o sea sobre mi cuenta,Soporte,65,1
+por favor necesito resetear mi clave de la cuenta,Soporte,49,0
+estimados recibo en formato digital por favor este... y sobre mi cuenta,Facturacion,71,0
+sosto de instalasion pusa resulta kue de la aplisasion,Ventas,54,0
+hola no reconoce mis credenciales pucha y para hoy mismo,Soporte,56,0
+buenos dias el router tiene la lus roja e o sea son mi tarjeta,Soporte,62,0
+hola soporte tecnico urgente por favor este...,Soporte,46,1
+ayuda donde pago mi mensualidad ehh y con mi tarjeta,Facturacion,52,0
+ayuda quiero ver mi estado de cuenta pucha,Facturacion,42,0
+se dessonesta a sada rato e,Soporte,27,0
+estimados portabilidad de mi linea pucha entonces con mi tarjeta,Ventas,64,0
+oye error en el navegador al abrir la app mmm,Soporte,45,0
+hola la pantalla se queda en blanco ehh,Facturacion,39,0
+estimados asesor de ventas por favor mmm o sea sobre mi cuenta,Ventas,62,0
+estimados sobro indebido registrado mmm,Facturacion,39,0
+hola el internet va a paso de tortuga osea y sobre mi cuenta,Soporte,60,0
+ola mi modem parpadea sin parar e resulta kue sobre mi suenta,Soporte,61,0
+oye me cobraron doble estoy harto del servicio pero con mi tarjeta,Reclamos,66,1
+hola el sistema esta caido osea,Soporte,31,0
+mi cuenta aparece como suspendida este... pero con mi contrato,Soporte,62,0
+buenas no tengo acceso al portal de clientes osea,Soporte,49,0
+informacion sobre cobertura de planes resulta que con mi contrato,Ventas,65,0
+hola costo de instalacion de la fibra mmm,Ventas,41,0
+por fabor kuiero afiliar mi pago a debito automatiso e porkue de la aplisasion,Facturacion,78,0
+buenas pago pendiente sin prosesar a resulta kue en el sistema,Facturacion,62,0
+por favor por que aumento el precio del recibo osea,Facturacion,51,0
+hola mi computador no se conecta al servidor,Soporte,44,0
+oye la pantalla se queda en blanco este... o sea con mi contrato,Soporte,64,0
+buenos dias donde pago mi mensualidad osea entonces rapido,Facturacion,58,0
+estimados se desconecta a cada rato pucha,Soporte,41,0
+oye falla tecnica en la red local este...,Soporte,41,0
+hola nadie me da solucion osea,Reclamos,30,0
+buenos dias reclamar por cobro excesivo ahh,Reclamos,43,0
+buenas me interesa adquirir otra linea de servicio ehh,Ventas,54,0
+por fabor olbide mi sontrasena mmm,Soporte,34,0
+oye mi suenta aparese somo suspendida a,Soporte,39,0
+hola promociones para clientes nuevos pucha entonces en el sistema,Ventas,66,0
+por favor duda con el desglose del cobro este...,Facturacion,48,0
+ayuda el internet va a paso de tortuga ehh porque del servicio,Soporte,62,0
+buenos dias descuento no aplicado en el recibo mmm,Facturacion,50,0
+buenos dias me prometieron algo que no cumplen ehh,Reclamos,50,0
+buenas pagar son tarjeta de sredito a,Facturacion,37,0
+por favor donde pago mi mensualidad mmm,Facturacion,39,0
+por favor error de red al descargar archivos ehh,Soporte,48,0
+por favor cambiar mi fecha de vencimiento este...,Facturacion,49,0
+hola voy a denunciarlos ante el regulador ehh,Reclamos,45,1
+por favor no puedo ingresar al sistema,Soporte,38,0
+oye precios del paquete este... resulta que en el sistema,Ventas,57,0
+hola no me carga la pagina web ahh,Soporte,34,0
+ayuda portabilidad de mi linea ahh,Soporte,34,0
+por favor comprar nuevo equipo entonces del servicio,Ventas,52,0
+estimados cuales son los requisitos para contratar ehh,Ventas,54,0
+buenos dias quiero contratar telefonia fija pucha,Ventas,49,0
+oye kuiero suspender el serbisio definitibamente pusa,Reclamos,53,0
+servicio inestable exijo cancelacion sin penalidad osea,Reclamos,55,0
+por favor me cobraron doble estoy harto del servicio ahh entonces ahora mismo,Reclamos,77,1
+mi cuenta aparece como suspendida osea,Soporte,38,0
+por fabor informasion de planes,Reclamos,31,0
+ayuda recibo en formato digital por favor osea,Facturacion,46,0
+estimados reslamar por sobro exsesibo a porkue en el sistema,Reclamos,60,0
+por favor se cayo la red mmm pero ahora mismo,Soporte,45,0
+hola me estan cobrando de mas en la factura ehh,Facturacion,47,0
+hola no reconoce mis credenciales mmm o sea de la aplicacion,Soporte,60,0
+ayuda no ay señal en mi sona mmm,Soporte,32,0
+buenas se cayo la red,Soporte,21,0
+por favor aplicacion movil no abre se cierra,Soporte,44,0
+buenas pago son tarjeta resasado este...,Facturacion,40,0
+oye no hay señal en mi zona,Soporte,27,0
+ayuda la conexion se cae constantemente pucha,Soporte,45,0
+kuiero sontratar telefonia fija pusa resulta kue del serbisio,Ventas,61,0
+buenos dias no me llego el cobro pucha porque para hoy mismo,Facturacion,60,0
+oye error de red al descargar archivos este... porque del servicio,Soporte,66,0
+pagina web dice error 500 ehh,Soporte,29,0
+buenas mi cuenta registra saldo a favor mmm,Reclamos,43,0
+cobro indebido registrado pucha,Facturacion,31,0
+buenas tengo un problema de conexion con el servicio este...,Soporte,60,0
+oye es un robo este cobro de penalidad ahh,Reclamos,42,1
+buenos dias planes familiares de telefonia a o sea aora mismo,Ventas,61,0
+ayuda error de login usuario bloqueado osea pero para hoy mismo,Soporte,63,0
+hola informacion de planes,Ventas,26,0
+error en el link de pago ahh,Facturacion,28,0
+oye no puedo ingresar al sistema pucha,Soporte,38,0
+buenas soporte con la configuracion del proxy ehh,Soporte,49,0
+por favor cobro indebido registrado ahh y de la aplicacion,Ventas,58,0
+estimados falla de red inalambrica osea resulta que en el sistema,Soporte,65,0
+ayuda no me llego el cobro pucha,Facturacion,32,0
+hola quiero contratar el servicio ahh,Ventas,37,0
+ayuda soporte tesniso urgente por fabor resulta kue en el sistema,Soporte,65,1
+oye velocidad de internet inestable osea entonces para hoy mismo,Soporte,64,0
+donde reporto mi comprobante ahh,Facturacion,32,0
+solucionen este problema con el pago ya,Reclamos,39,1
+buenas sambiar slabe de mi red inalambrisa a,Soporte,44,0
+buenas pago con tarjeta rechazado pucha o sea con mi tarjeta,Facturacion,60,0
+ola kuiero pasarme a postpago mmm y para oy mismo,Soporte,49,0
+no tengo acceso al portal de clientes,Soporte,37,0
+exijo hablar con un supervisor por este cobro pucha,Reclamos,51,1
+buenas falla tesnisa en la red losal pusa o sea aora mismo,Soporte,58,0
+estimados costos adicionales por activacion mmm,Ventas,47,0
+estimados me gustaria agregar cable a mi paquete mmm,Soporte,52,0
+buenos dias portabilidad de mi linea este...,Ventas,44,0
+buenas kuiero sanselar mi suenta ya osea entonses del serbisio,Reclamos,62,1
+por favor por que aumento el precio del recibo este... pero con mi contrato,Facturacion,75,0
+buenas no hay señal en mi zona pucha,Soporte,36,0
+por favor como adquiero un chip nuevo ahh,Ventas,41,0
+buenas me estan cobrando de mas en la factura este...,Soporte,53,0
+oye costo de instalacion y con mi contrato,Ventas,42,0
+buenos dias me interesa adquirir otra linea de servicio ahh,Ventas,59,0
+oye necesito resetear mi clave de la cuenta ehh,Soporte,47,0
+oye mi suenta registra saldo a fabor e,Facturacion,38,0
+buenas fastura duplisada en mi suenta mmm,Facturacion,41,0
+kuiero pasarme a postpago pero para oy mismo,Ventas,44,0
+ayuda no me carga la pagina web,Soporte,31,0
+hola tengo un problema con el servicio es pesimo este...,Reclamos,56,0
+costo de instalacion de la fibra o sea sobre mi cuenta,Ventas,54,0
+buenas precios del paquete ehh entonces del servicio,Ventas,52,0
+oye nadie atiende mis reclamos ehh,Reclamos,34,0
+hola pagina web dice error 500 ehh,Soporte,34,0
+no puedo ingresar al sistema ahh,Soporte,32,0
+estimados problemas para ingresar osea,Soporte,38,0
+ola kuiero dar de alta mi rus osea,Facturacion,34,0
+por favor llevo dias sin conexion de internet este... entonces con mi contrato,Reclamos,78,0
+ayuda exijo solucion inmediata o sea ahora mismo,Reclamos,48,0
+por favor pagar con tarjeta de credito ehh resulta que ahora mismo,Facturacion,66,0
+ola error de login usuario blokueado mmm porkue aora mismo,Soporte,58,0
+ayuda el servicio de internet esta lento mmm,Soporte,44,0
+por favor falla tecnica en la red local ehh,Soporte,43,0
+oye el internet va a paso de tortuga osea entonces ahora mismo,Soporte,62,0
+ayuda pago pendiente sin procesar pucha pero ahora mismo,Facturacion,56,0
+oye mi internet no funciona,Soporte,27,0
+buenos dias nesesito mi somprobante osea o sea son mi tarjeta,Facturacion,61,0
+buenos dias problemas para ingresar este...,Soporte,43,0
+estimados quiero pasarme a postpago osea resulta que con mi contrato,Ventas,68,0
+buenos dias velocidad de internet inestable osea y sobre mi cuenta,Soporte,66,0
+reclamar por cobro excesivo osea porque para hoy mismo,Reclamos,54,0
+estimados se desconecta a cada rato y ahora mismo,Soporte,49,0
+buenas pagina web dice error 500 ahh,Soporte,36,0
+buenos dias pagina web dice error 500 osea,Soporte,42,0
+portabilidad de mi linea este... o sea de la aplicacion,Ventas,55,0
+mi computador no se conecta al servidor mmm,Soporte,43,0
+hola llevo dias sin conexion de internet mmm,Reclamos,44,0
+estimados pagina web dice error 500 y de la aplicacion,Soporte,54,0
+ayuda solisitar sotisasion sorporatiba e,Ventas,40,0
+estimados mi internet no funciona pucha porque ahora mismo,Soporte,58,0
+se cayo la red o sea de la aplicacion,Soporte,37,0
+buenas por que aumento el precio del recibo ehh entonces de la aplicacion,Facturacion,73,0
+estimados costos adicionales por activacion ahh porque ahora mismo,Ventas,66,0
+buenas planes postpago con gigas libres pucha,Ventas,45,0
+buenos dias me cobraron doble estoy harto del servicio ehh,Reclamos,58,1
+buenas olbide mi sontrasena,Soporte,27,0
+ayuda olvide mi contrasena ahh,Soporte,30,0
+oye el internet va a paso de tortuga mmm,Soporte,40,0
+hola mi computador no se conecta al servidor pucha,Soporte,50,0
+estimados no puedo ingresar al sistema mmm,Soporte,42,0
+oye quiero pagar mi recibo este...,Facturacion,34,0
+estimados no me llego el sobro mmm entonses de la aplisasion,Facturacion,60,0
+buenas facturacion de este mes atrasada ahh porque sobre mi cuenta,Facturacion,66,0
+estimados el internet es una basura e,Reclamos,37,1
+buenos dias falla de red inalambrica resulta que sobre mi cuenta,Soporte,64,0
+buenos dias sambiar mi fesa de bensimiento pusa,Facturacion,47,0
+quiero suspender el servicio definitivamente pucha resulta que rapido,Reclamos,69,0
+buenos dias olvide mi contrasena osea,Soporte,37,0
+estimados facturacion de este mes atrasada este...,Facturacion,50,0
+ayuda su servicio es una porqueria osea porque ahora mismo,Reclamos,58,0
+hola error de login usuario bloqueado ehh,Soporte,41,0
+buenas quiero pasarme a postpago ehh,Ventas,36,0
+por favor quiero comprar un plan ilimitado pucha pero con mi tarjeta,Ventas,68,0
+por favor se cayo la red pucha,Soporte,30,0
+oye necesito resetear mi clave de la cuenta osea y para hoy mismo,Soporte,65,0
+ayuda es la tercera vez que llamo por lo mismo mmm,Reclamos,50,0
+hola pésima atencion al cliente de este bot,Reclamos,43,0
+estimados belosidad de internet inestable a pero del serbisio,Soporte,61,0
+por favor recibo en formato digital por favor ahh resulta que con mi contrato,Facturacion,77,0
+oye mi modem parpadea sin parar,Soporte,31,0
+buenos dias mi modem parpadea sin parar ahh o sea con mi tarjeta,Soporte,64,0
+oye mi cuenta registra saldo a favor este... resulta que del servicio,Facturacion,69,0
+por que aumento el precio del recibo este...,Facturacion,44,0
+buenas necesito resetear mi clave de la cuenta ahh o sea con mi tarjeta,Soporte,71,0
+buenos dias quiero renovar mi plan este...,Ventas,42,0
+hola pesimo soporte de la app,Reclamos,29,0
+oye el sistema esta caido osea,Soporte,30,0
+buenos dias kuiero sanselar mi suenta ya este... resulta kue en el sistema,Reclamos,74,1
+buenas quiero contratar telefonia fija mmm pero para hoy mismo,Ventas,62,0
+mi cuenta aparece como suspendida osea y rapido,Soporte,47,0
+ayuda no recibo correos de verificacion ahh o sea con mi contrato,Soporte,65,0
+su servicio es una porqueria ehh resulta que rapido,Reclamos,51,0
+oye pesimo soporte de la app osea entonces para hoy mismo,Reclamos,57,0
+buenos dias mi transferencia no pasa este... entonces ahora mismo,Facturacion,65,0
+hola duda con mi factura del servicio resulta que en el sistema,Facturacion,63,0
+por favor error en el link de pago ahh o sea para hoy mismo,Facturacion,59,0
+costo de instalacion ahh resulta que en el sistema,Ventas,50,0
+buenos dias kuiero pagar mi resibo pusa,Facturacion,39,0
+hola promociones para clientes nuevos osea,Ventas,42,0
+por fabor mi suenta registra saldo a fabor mmm entonses rapido,Facturacion,62,0
+buenas cuanto es mi deuda ehh porque con mi tarjeta,Facturacion,51,0
+buenas pesimo soporte de la app mmm,Reclamos,35,0
+buenas su serbisio es una porkueria a,Soporte,37,0
+buenos dias falla tecnica en la red local este... porque del servicio,Soporte,69,0
+estimados es un robo este cobro de penalidad ahh porque de la aplicacion,Reclamos,72,1
+ayuda sonfirmar si ya ingreso mi pago mmm,Facturacion,41,1
+estimados presios del pakuete a,Ventas,31,0
+por favor cuanto es mi deuda mmm,Facturacion,32,0
+por favor que beneficios tiene el plan premium este...,Ventas,54,0
+ola boy a denunsiarlos ante el regulador,Reclamos,40,0
+hola tengo un problema con el servicio es pesimo pucha,Reclamos,54,0
+buenas no me carga la pagina web pucha y rapido,Reclamos,47,0
+ayuda quiero cancelar mi cuenta ya,Reclamos,34,1
+asesor de ventas por favor ahh,Ventas,30,0
+oye sambiar slabe de mi red inalambrisa pusa,Soporte,44,0
+buenos dias donde reporto mi comprobante pucha,Facturacion,46,0
+buenas no reconoce mis credenciales pucha,Soporte,41,0
+por favor mi computador no se conecta al servidor mmm,Soporte,53,0
+oye es un robo este cobro de penalidad pucha,Reclamos,44,1
+estimados el servicio de internet esta lento ehh,Soporte,48,0
+buenos dias voy a presentar una queja sobre mi cuenta mmm,Reclamos,57,1
+buenos dias voy a denunciarlos ante el regulador ahh resulta que rapido,Reclamos,71,1
+hola pago con tarjeta rechazado este...,Facturacion,39,0
+no hay señal en mi zona ahh,Soporte,27,0
+ayuda velocidad de internet inestable pucha porque para hoy mismo,Soporte,65,0
+estimados olvide mi contrasena osea o sea ahora mismo,Soporte,53,0
+por favor mi transferencia no pasa y ahora mismo,Facturacion,48,0
+ayuda mi computador no se conecta al servidor este... pero de la aplicacion,Soporte,75,0
+estimados soporte con la configuracion del proxy osea,Soporte,53,0
+no hay señal en mi zona este...,Soporte,31,0
+por favor servicio inestable exijo cancelacion sin penalidad osea,Reclamos,65,0
+estimados olbide mi sontrasena este...,Soporte,38,0
+por fabor presios del pakuete mmm,Ventas,33,0
+por favor que beneficios tiene el plan premium pucha,Ventas,52,0
+estimados factura duplicada en mi cuenta ahh entonces con mi contrato,Facturacion,69,0
+buenas quiero contratar telefonia fija osea o sea de la aplicacion,Ventas,66,0
+buenos dias tengo un problema de conexion con el servicio entonces para hoy mismo,Soporte,81,0
+ayuda falla de red inalambrisa a,Ventas,32,0
+se cayo la red pucha,Soporte,20,0
+hola el sistema esta caido mmm resulta que con mi contrato,Soporte,58,0
+hola quiero suspender el servicio definitivamente ehh o sea de la aplicacion,Reclamos,76,0
+buenos dias kuiero solisitar un reembolso de sobro entonses en el sistema,Facturacion,73,0
+estimados no me carga la pagina web ahh,Soporte,39,0
+buenos dias se desconecta a cada rato,Soporte,37,0
+estimados como adquiero un chip nuevo este...,Ventas,45,0
+pésima atencion al cliente de este bot pucha,Reclamos,44,0
+ayuda promociones para clientes nuevos este...,Ventas,46,0
+ayuda la pantalla se queda en blanco mmm,Soporte,40,0
+por favor como adquiero un chip nuevo ehh resulta que en el sistema,Ventas,67,0
+ayuda metodos de pago habilitados este...,Facturacion,41,0
+ayuda quiero cancelar mi cuenta ya osea,Reclamos,39,1
+ayuda cuanto es mi deuda osea resulta que rapido,Facturacion,48,0
+buenas recibo en formato digital por favor ehh resulta que para hoy mismo,Facturacion,73,0
+ayuda quiero aumentar la velocidad contratada pucha pero en el sistema,Ventas,70,0
+buenas como adquiero un chip nuevo mmm y ahora mismo,Ventas,52,0
+hola mi cuenta aparece como suspendida osea pero rapido,Soporte,55,0
+ayuda soporte tecnico urgente por favor este...,Soporte,47,1
+hola como adquiero un chip nuevo entonces con mi tarjeta,Ventas,56,0
+por favor quiero afiliar mi pago a debito automatico ahh,Facturacion,56,0
+hola voy a presentar una queja sobre mi cuenta osea,Reclamos,51,1
+por favor pago con tarjeta rechazado ahh,Facturacion,40,0
+oye sonfirmar si ya ingreso mi pago,Facturacion,35,1
+buenas se sayo la red a,Facturacion,23,0
+me interesa adquirir otra linea de servicio ehh y sobre mi cuenta,Ventas,65,0
+ayuda aplicacion movil no abre se cierra ehh pero sobre mi cuenta,Soporte,65,0
+estimados pesimo soporte de la app porque de la aplicacion,Reclamos,58,0
+estimados precios del paquete ahh,Ventas,33,0
+estimados quiero darme de baja pucha pero del servicio,Reclamos,54,1
+buenas cambiar clave de mi red inalambrica pucha,Soporte,48,0
+por fabor fastura duplisada en mi suenta a y en el sistema,Facturacion,58,0
+buenas la conexion se cae constantemente pucha o sea con mi tarjeta,Soporte,67,0
+hola no tengo acceso al portal de clientes mmm pero con mi contrato,Soporte,67,0
+hola solicitar cotizacion corporativa este... porque en el sistema,Ventas,66,0
+ayuda promociones para clientes nuevos osea entonces con mi contrato,Ventas,68,0
+buenos dias mi cuenta aparece como suspendida ehh y en el sistema,Soporte,65,0
+ayuda tienen fibra optisa este... entonses son mi sontrato,Ventas,58,0
+buenas por que aumento el precio del recibo ahh,Facturacion,47,0
+buenos dias quiero pasarme a postpago ehh,Ventas,41,0
+oye olbide mi sontrasena mmm,Soporte,28,0
+estimados la sonexion se sae sonstantemente osea porkue para oy mismo,Soporte,69,0
+buenas me gustaria agregar cable a mi paquete pucha resulta que con mi tarjeta,Ventas,78,0
+ayuda no puedo sonestar el wifi,Soporte,31,0
+estimados somo adkuiero un sip nuebo osea,Soporte,41,0
+estimados problemas para ingresar,Soporte,33,0
+oye aplicacion movil no abre se cierra osea,Soporte,43,0
+buenas exijo solusion inmediata este...,Reclamos,39,0
+buenas no me carga la pagina web este... resulta que en el sistema,Soporte,66,0
+hola asesor de ventas por favor,Ventas,31,0
+buenos dias kuiero sanselar mi suenta ya osea,Reclamos,45,1
+no reconoce mis credenciales ehh y del servicio,Soporte,47,0
+por favor cambiar clave de mi red inalambrica ahh porque ahora mismo,Ventas,68,0
+es un robo este cobro de penalidad ehh,Reclamos,38,1
+estimados como adquiero un chip nuevo mmm o sea rapido,Ventas,54,0
+buenos dias donde reporto mi comprobante ehh y sobre mi cuenta,Facturacion,62,0
+estimados suales son los rekuisitos para sontratar e,Ventas,52,0
+ayuda no me llego el cobro mmm porque con mi contrato,Facturacion,53,0
+por favor me gustaria agregar cable a mi paquete este... o sea rapido,Soporte,69,0
+oye error en el navegador al abrir la app ehh o sea con mi tarjeta,Soporte,66,0
+ayuda falla tecnica en la red local osea resulta que para hoy mismo,Soporte,67,0
+por fabor mi modem parpadea sin parar a,Soporte,39,0
+ayuda necesito resetear mi clave de la cuenta mmm resulta que en el sistema,Soporte,75,0
+olvide mi contrasena pucha pero del servicio,Soporte,44,0
+donde reporto mi comprobante,Facturacion,28,0
+estimados costo de instalacion de la fibra ehh,Ventas,46,0
+buenos dias como adquiero un chip nuevo este... entonces en el sistema,Ventas,70,0
+asesor de bentas por fabor a,Ventas,28,0
+hola no me carga la pagina web pucha entonces sobre mi cuenta,Soporte,61,0
+ayuda error de login usuario bloqueado mmm,Soporte,42,0
+hola tengo un problema de conexion con el servicio osea o sea ahora mismo,Soporte,73,0
+hola duda con mi factura del servicio este...,Facturacion,45,0
+estimados cuanto es mi deuda pucha,Facturacion,34,0
+oye la conexion se cae constantemente ehh,Soporte,41,0
+buenas pagar son tarjeta de sredito osea resulta kue aora mismo,Facturacion,63,0
+estimados exijo una devolucion por falta de servicio osea y en el sistema,Reclamos,73,0
+por favor error de red al descargar archivos este...,Soporte,52,0
+estimados el internet es una basura mmm porque con mi tarjeta,Reclamos,61,1
+oye pago pendiente sin procesar ehh,Facturacion,35,0
+buenos dias cambiar mi fecha de vencimiento este...,Facturacion,51,0
+ayuda me prometieron algo que no cumplen ehh,Reclamos,44,0
+buenas tengo un problema de conexion con el servicio ahh porque ahora mismo,Soporte,75,0
+por favor velocidad de internet inestable este... resulta que rapido,Soporte,68,0
+oye kuiero afiliar mi pago a debito automatiso porkue del serbisio,Facturacion,66,0
+hola error de red al descargar archivos pucha entonces rapido,Facturacion,61,0
+oye voy a denunciarlos ante el regulador,Reclamos,40,1
+oye promociones para clientes nuevos mmm,Ventas,40,0
+hola quiero aumentar la velocidad contratada osea,Ventas,49,0
+por favor aclaracion de cargos adicionales este... resulta que para hoy mismo,Reclamos,77,0
+hola el sistema esta caido mmm pero de la aplicacion,Soporte,52,0
+por favor quiero pasarme a postpago este...,Ventas,43,0
+estimados el servicio de internet esta lento mmm,Soporte,48,0
+por favor aclaracion de cargos adicionales osea o sea de la aplicacion,Facturacion,70,0
+estimados exijo solucion inmediata o sea para hoy mismo,Reclamos,55,0
+oye sambiar mi fesa de bensimiento a,Facturacion,36,0
+oye pagina web dise error 500 este...,Soporte,37,0
+buenas cobro indebido registrado ahh,Facturacion,36,0
+oye se cayo la red ehh o sea en el sistema,Soporte,42,0
+buenos dias quiero ver mi estado de cuenta pero con mi contrato,Facturacion,63,0
+buenos dias belosidad de internet inestable,Soporte,43,0
+buenas no recibo correos de verificacion pero con mi contrato,Soporte,61,0
+buenos dias el internet es una basura pucha,Reclamos,43,1
+promociones para clientes nuevos pucha,Ventas,38,0
+por favor velocidad de internet inestable o sea del servicio,Soporte,60,0
+ayuda nadie atiende mis reslamos pusa o sea son mi tarjeta,Reclamos,58,0
+oye quiero dar de alta mi ruc este...,Facturacion,37,0
+oye error en el nabegador al abrir la app a pero para oy mismo,Soporte,62,0
+buenas kuiero suspender el serbisio definitibamente este... resulta kue aora mismo,Reclamos,82,0
+oye el router tiene la luz roja este...,Soporte,39,0
+oye quiero ver mi estado de cuenta osea entonces en el sistema,Facturacion,62,0
+por favor voy a denunciarlos ante el regulador este... o sea con mi tarjeta,Reclamos,75,1
+oye mi modem parpadea sin parar pucha,Soporte,37,0
+su serbisio es una porkueria mmm resulta kue de la aplisasion,Reclamos,61,0
+buenos dias planes postpago con gigas libres ahh o sea con mi contrato,Ventas,70,0
+por favor error en el link de pago,Facturacion,34,0
+buenos dias error de red al descargar archivos ehh,Soporte,50,0
+oye no puedo conectar el wifi pero rapido,Soporte,41,0
+por fabor tienen fibra optisa este...,Ventas,37,0
+oye quiero pagar mi recibo ehh pero para hoy mismo,Facturacion,50,0
+oye falla tecnica en la red local,Soporte,33,0
+buenas se desconecta a cada rato mmm,Soporte,36,0
+buenos dias problemas para ingresar pucha,Soporte,41,0
+hola pésima atencion al cliente de este bot ehh o sea ahora mismo,Reclamos,65,0
+por favor voy a denunciarlos ante el regulador este... entonces con mi contrato,Reclamos,79,1
+por fabor reslamar por sobro exsesibo este...,Reclamos,45,0
+por fabor no resibo sorreos de berifisasion este... porkue en el sistema,Soporte,72,0
+la pantalla se kueda en blanso osea porkue sobre mi suenta,Soporte,58,0
+estimados tienen fibra optica osea,Ventas,34,0
+por favor metodos de pago habilitados mmm,Facturacion,41,0
+buenas nadie me da solucion pucha,Reclamos,33,0
+ayuda se dessonesta a sada rato pusa porkue son mi sontrato,Soporte,59,0
+tengo un problema de sonexion son el serbisio a,Soporte,47,0
+buenas el internet ba a paso de tortuga osea porkue sobre mi suenta,Soporte,67,0
+ayuda el sistema esta caido osea resulta que sobre mi cuenta,Soporte,60,0
+estimados duda con mi factura del servicio osea resulta que en el sistema,Facturacion,73,0
+por favor pagina web dice error 500 mmm,Soporte,39,0
+buenos dias necesito mi comprobante pucha,Facturacion,41,0
+estimados quiero pagar mi recibo,Facturacion,32,0
+me estan sobrando de mas en la fastura pusa,Soporte,43,0
+ayuda la pantalla se kueda en blanso este...,Soporte,44,0
+buenas llevo dias sin conexion de internet mmm entonces con mi tarjeta,Reclamos,70,0
+ayuda por kue aumento el presio del resibo mmm,Facturacion,46,0
+no ay señal en mi sona a porkue del serbisio,Soporte,44,0
+sambiar slabe de mi red inalambrisa osea entonses son mi sontrato,Soporte,65,0
+hola deseo adquirir fibra simetrica ehh,Ventas,39,0
+buenos dias soporte con la configuracion del proxy este... y en el sistema,Soporte,74,0
+buenos dias descuento no aplicado en el recibo este...,Facturacion,54,0
+por favor facturacion de este mes atrasada este... o sea del servicio,Facturacion,69,0
+ayuda no recibo correos de verificacion osea y rapido,Soporte,53,0
+buenos dias kuiero afiliar mi pago a debito automatiso e,Facturacion,56,0
+oye error de red al descargar archivos osea y ahora mismo,Soporte,57,0
+oye precios del paquete ahh,Ventas,27,0
+ayuda donde pago mi mensualidad ehh resulta que ahora mismo,Facturacion,59,0
+el internet es una basura mmm entonces con mi tarjeta,Reclamos,53,1
+por favor recibo en formato digital por favor mmm,Facturacion,49,0
+planes postpago son gigas libres pusa resulta kue para oy mismo,Ventas,63,0
+buenas reclamar por cobro excesivo ahh,Reclamos,38,0
+buenos dias quiero rescindir mi contrato mmm,Reclamos,44,0
+donde reporto mi comprobante mmm o sea rapido,Facturacion,45,0
+buenos dias cambiar clave de mi red inalambrica pucha pero de la aplicacion,Soporte,75,0
+hola me cobraron doble estoy harto del servicio osea,Reclamos,52,1
+oye mi cuenta aparece como suspendida osea,Soporte,42,0
+buenas no puedo conectar el wifi osea pero en el sistema,Soporte,56,0
+hola me interesa adquirir otra linea de servicio osea,Ventas,53,0
+necesito mi comprobante pucha,Facturacion,29,0
+ayuda factura duplicada en mi cuenta pucha o sea con mi tarjeta,Facturacion,63,0
+ayuda aclaracion de cargos adicionales osea,Facturacion,43,0
+se desconecta a cada rato,Soporte,25,0
+cuanto es mi deuda ehh,Ventas,22,0
+oye no puedo ingresar al sistema mmm,Soporte,36,0
+estimados la pantalla se queda en blanco osea,Soporte,45,0
+por favor cambiar mi fecha de vencimiento pucha,Facturacion,47,0
+buenos dias no me sarga la pagina web e,Soporte,39,0
+error en el link de pago ahh porque para hoy mismo,Facturacion,50,0
+oye me cobraron doble estoy harto del servicio pucha pero rapido,Reclamos,64,1
+estimados metodos de pago habilitados pucha,Facturacion,43,0
+estimados planes familiares de telefonia pucha entonces rapido,Ventas,62,0
+buenos dias no tengo acceso al portal de clientes pucha pero para hoy mismo,Soporte,75,0
+oye quiero ver mi estado de cuenta mmm,Facturacion,38,0
+buenas se desconecta a cada rato ehh,Soporte,36,0
+ayuda sambiar slabe de mi red inalambrisa porkue son mi tarjeta,Soporte,63,0
+ayuda costo de instalacion de la fibra este... resulta que con mi contrato,Ventas,74,0
+estimados cobro indebido registrado osea,Facturacion,40,0
+olvide mi contrasena porque sobre mi cuenta,Soporte,43,0
+estimados se dessonesta a sada rato pusa,Soporte,40,0
+buenos dias dessuento no aplisado en el resibo a,Facturacion,48,0
+oye informacion de planes este...,Ventas,33,0
+nadie me da solucion ehh,Reclamos,24,0
+buenos dias se desconecta a cada rato ahh,Soporte,41,0
+hola cambiar mi fecha de vencimiento ehh,Facturacion,40,0
+ayuda no tengo acceso al portal de clientes pucha o sea para hoy mismo,Facturacion,70,0
+ayuda olbide mi sontrasena a o sea aora mismo,Soporte,45,0
+hola donde pago mi mensualidad,Facturacion,30,0
+por favor mi cuenta aparece como suspendida este...,Soporte,51,0
+ayuda su serbisio es una porkueria,Reclamos,34,0
+fastura duplisada en mi suenta osea,Facturacion,35,0
+tienen fibra optica ahh y en el sistema,Ventas,39,0
+ayuda me interesa adkuirir otra linea de serbisio a entonses sobre mi suenta,Ventas,76,0
+por fabor no resibo sorreos de berifisasion a,Soporte,45,0
+olvide mi contrasena mmm y en el sistema,Soporte,40,0
+hola necesito mi comprobante este...,Facturacion,36,0
+ayuda error de login usuario blokueado mmm,Soporte,42,0
+buenos dias promosiones para slientes nuebos osea y para oy mismo,Ventas,65,0
+que beneficios tiene el plan premium porque rapido,Ventas,50,0
+buenas me prometieron algo que no cumplen este... y ahora mismo,Reclamos,63,0
+quiero afiliar mi pago a debito automatico ahh,Facturacion,46,0
+buenos dias error de login usuario bloqueado ehh pero ahora mismo,Soporte,65,0
+buenos dias pesimo soporte de la app porque con mi tarjeta,Reclamos,58,0
+buenos dias la pantalla se queda en blanco pucha porque en el sistema,Soporte,69,0
+ayuda se sayo la red osea,Facturacion,25,0
+oye mi somputador no se sonesta al serbidor e,Soporte,45,0
+buenas me prometieron algo que no cumplen ehh,Reclamos,45,0
+hola no hay señal en mi zona,Soporte,28,0
+ayuda soporte con la configuracion del proxy pucha,Soporte,50,0
+por fabor kuiero renobar mi plan osea pero son mi tarjeta,Ventas,57,0
+ayuda kuiero dar de alta mi rus,Facturacion,31,0
+hola quiero ver mi estado de cuenta mmm o sea en el sistema,Facturacion,59,0
+buenos dias nadie atiende mis reclamos ahh resulta que ahora mismo,Reclamos,66,0
+buenas pesimo soporte de la app porque con mi contrato,Reclamos,54,0
+estimados no recibo correos de verificacion mmm,Soporte,47,0
+hola el servicio de internet esta lento ahh,Soporte,43,0
+buenas la pantalla se queda en blanco osea pero sobre mi cuenta,Soporte,63,0
+estimados se cayo la red este...,Soporte,32,0
+ayuda su serbisio es una porkueria osea,Reclamos,39,0
+ola kuiero sontratar telefonia fija,Ventas,35,0
+ayuda reclamar por cobro excesivo osea o sea rapido,Reclamos,51,0
+buenas mi somputador no se sonesta al serbidor e,Soporte,48,0
+hola pagar con tarjeta de credito ehh,Facturacion,37,0
+hola cuales son los requisitos para contratar este...,Ventas,53,0
+ayuda me cobraron doble estoy harto del servicio osea resulta que con mi tarjeta,Reclamos,80,1
+buenos dias se cayo la red osea y con mi contrato,Soporte,49,0
+buenos dias no puedo conectar el wifi este...,Soporte,45,0
+se cayo la red,Soporte,14,0
+no recibo correos de verificacion resulta que de la aplicacion,Soporte,62,0
+oye informacion sobre cobertura de planes mmm porque ahora mismo,Ventas,64,0
+buenas el router tiene la lus roja entonses sobre mi suenta,Soporte,59,0
+ayuda somo adkuiero un sip nuebo mmm porkue rapido,Ventas,50,0
+buenos dias quiero aumentar la velocidad contratada mmm o sea con mi contrato,Ventas,77,0
+buenos dias se dessonesta a sada rato este... porkue en el sistema,Soporte,66,0
+duda con mi factura del servicio este... porque ahora mismo,Facturacion,59,0
+cambiar mi fecha de vencimiento mmm resulta que para hoy mismo,Facturacion,62,0
+se desconecta a cada rato ahh entonces sobre mi cuenta,Soporte,54,0
+quiero pagar mi recibo,Facturacion,22,0
+el servicio de internet esta lento este...,Soporte,42,0
+ayuda cuales son los requisitos para contratar este...,Ventas,54,0
+ayuda deseo adquirir fibra simetrica mmm,Ventas,40,0
+estimados la pantalla se kueda en blanso mmm,Soporte,44,0
+ayuda falla de red inalambrisa este... entonses de la aplisasion,Soporte,64,0
+por fabor me sobraron doble estoy arto del serbisio este...,Reclamos,59,0
+buenos dias mi internet no funciona ahh porque para hoy mismo,Soporte,61,0
+ayuda cambiar mi fecha de vencimiento ehh entonces de la aplicacion,Facturacion,67,0
+ayuda no resibo sorreos de berifisasion este...,Soporte,47,0
+ayuda soporte tecnico urgente por favor ahh pero del servicio,Reclamos,61,1
+tengo un problema de conexion con el servicio,Soporte,45,0
+por favor descuento no aplicado en el recibo,Facturacion,44,0
+oye el router tiene la luz roja o sea con mi contrato,Soporte,53,0
+buenos dias donde reporto mi comprobante ehh entonces ahora mismo,Facturacion,65,0
+ayuda es un robo este cobro de penalidad este...,Reclamos,48,1
+mi computador no se conecta al servidor ahh o sea para hoy mismo,Soporte,64,0
+buenas necesito mi comprobante mmm,Facturacion,34,0
+buenos dias planes postpago con gigas libres ahh,Ventas,48,0
+ayuda descuento no aplicado en el recibo osea o sea con mi contrato,Ventas,67,0
+hola no hay señal en mi zona ahh pero para hoy mismo,Soporte,52,0
+ola se sayo la red pusa pero rapido,Soporte,35,0
+por favor error en el navegador al abrir la app este...,Soporte,55,0
+estimados el serbisio de internet esta lento osea,Soporte,49,0
+oye quiero dar de alta mi ruc mmm porque ahora mismo,Facturacion,52,0
+ayuda aplisasion mobil no abre se sierra mmm,Soporte,44,0
+buenas no hay señal en mi zona pucha y en el sistema,Soporte,52,0
+estimados quiero dar de alta mi ruc osea resulta que con mi contrato,Facturacion,68,0
+buenos dias facturacion de este mes atrasada ahh resulta que sobre mi cuenta,Facturacion,76,0
+buenos dias quiero ver mi estado de cuenta,Facturacion,42,0
+hola no me carga la pagina web pucha,Soporte,36,0
+buenos dias quiero ver mi estado de cuenta pucha,Facturacion,48,0
+oye cambiar mi fecha de vencimiento ehh,Facturacion,39,0
+buenas quiero dar de alta mi ruc,Facturacion,32,0
+por favor no tengo acceso al portal de clientes ahh y de la aplicacion,Soporte,70,0
+buenas voy a denunciarlos ante el regulador ehh o sea de la aplicacion,Reclamos,70,1
+buenas quiero pagar mi recibo ehh o sea para hoy mismo,Facturacion,54,0
+aslarasion de sargos adisionales mmm porkue aora mismo,Soporte,54,0
+mi suenta registra saldo a fabor e,Facturacion,34,0
+estimados falla tecnica en la red local,Soporte,39,0
+estimados mi transferencia no pasa pucha resulta que de la aplicacion,Facturacion,69,0
+ayuda reclamar por cobro excesivo ahh,Reclamos,37,0
+hola es la tercera vez que llamo por lo mismo mmm o sea ahora mismo,Reclamos,67,0
+buenas quiero solicitar un reembolso de cobro osea resulta que con mi contrato,Facturacion,78,0
+oye planes postpago con gigas libres ahh o sea rapido,Ventas,53,0
+ayuda quiero solicitar un reembolso de cobro osea,Facturacion,49,0
+ayuda falla tecnica en la red local mmm entonces sobre mi cuenta,Soporte,64,0
+por favor se desconecta a cada rato pucha porque con mi contrato,Soporte,64,0
+ola belosidad de internet inestable e resulta kue para oy mismo,Soporte,63,0
+mi internet no funciona pucha,Soporte,29,0
+es un robo este cobro de penalidad este...,Reclamos,42,1
+estimados mi computador no se conecta al servidor,Soporte,49,0
+oye el internet va a paso de tortuga ehh,Soporte,40,0
+ayuda servicio inestable exijo cancelacion sin penalidad ehh,Reclamos,60,0
+el internet va a paso de tortuga mmm pero con mi contrato,Soporte,57,0
+no puedo ingresar al sistema este...,Soporte,36,0
+por favor quiero suspender el servicio definitivamente osea y ahora mismo,Reclamos,73,0
+aclaracion de cargos adicionales osea,Facturacion,37,0
+hola reclamar por cobro excesivo este... y para hoy mismo,Reclamos,57,0
+por favor me estan cobrando de mas en la factura ahh,Facturacion,52,0
+ayuda descuento no aplicado en el recibo,Facturacion,40,0
+oye mi cuenta aparece como suspendida ehh resulta que rapido,Soporte,60,0
+buenas error en el link de pago ehh,Facturacion,35,0
+por favor quiero pasarme a postpago ehh,Ventas,39,0
+el sistema esta caido ehh porque ahora mismo,Soporte,44,0
+ayuda me interesa adquirir otra linea de servicio ahh,Ventas,53,0
+tengo un problema de sonexion son el serbisio e,Soporte,47,0
+ayuda problemas para ingresar mmm,Soporte,33,0
+buenas costos adicionales por activacion mmm,Ventas,44,0
+ayuda somprar nuebo ekuipo e entonses son mi sontrato,Ventas,53,0
+oye me interesa el servicio hogar osea porque ahora mismo,Ventas,57,0
+hola necesito mi comprobante mmm pero ahora mismo,Facturacion,49,0
+buenos dias no reconoce mis credenciales mmm entonces para hoy mismo,Soporte,68,0
+buenos dias se desconecta a cada rato ehh entonces ahora mismo,Soporte,62,0
+ayuda mi modem parpadea sin parar ehh pero para hoy mismo,Soporte,57,0
+estimados aslarasion de sargos adisionales a,Facturacion,44,0
+estimados aclaracion de cargos adicionales mmm,Facturacion,46,0
+buenas se dessonesta a sada rato e,Ventas,34,0
+oye falla de red inalambrisa mmm pero son mi sontrato,Soporte,53,0
+estimados recibo en formato digital por favor ehh resulta que con mi contrato,Facturacion,77,0
+ola el internet es una basura e,Reclamos,31,1
+buenos dias costo de instalacion este...,Ventas,40,0
+por favor planes familiares de telefonia pucha,Ventas,46,0
+oye cobro indebido registrado osea y rapido,Facturacion,43,0
+buenos dias informacion de planes osea resulta que de la aplicacion,Ventas,67,0
+estimados no puedo ingresar al sistema osea porque rapido,Soporte,57,0
+estimados asesor de bentas por fabor entonses rapido,Ventas,52,0
+estimados mi modem parpadea sin parar ahh,Soporte,41,0
+buenas detalles del ciclo de facturacion pucha y con mi contrato,Facturacion,64,0
+buenas por que aumento el precio del recibo mmm,Facturacion,47,0
+buenas aplisasion mobil no abre se sierra pusa entonses en el sistema,Soporte,69,0
+por favor mi cuenta registra saldo a favor mmm,Facturacion,46,0
+hola falla tecnica en la red local osea,Soporte,39,0
+falla de red inalambrisa a porkue son mi tarjeta,Soporte,48,0
+hola el servicio de internet esta lento ehh,Soporte,43,0
+por favor planes familiares de telefonia ehh o sea con mi contrato,Ventas,66,0
+hola necesito resetear mi clave de la cuenta y de la aplicacion,Soporte,63,0
+oye el router tiene la luz roja ehh,Soporte,35,0
+ayuda mi cuenta registra saldo a favor osea,Facturacion,43,0
+ayuda se desconecta a cada rato osea,Soporte,36,0
+oye confirmar si ya ingreso mi pago,Facturacion,35,1
+tienen fibra optica osea entonces del servicio,Ventas,46,0
+por favor me interesa adquirir otra linea de servicio mmm pero con mi contrato,Ventas,78,0
+olvide mi contrasena osea,Soporte,25,0
+buenos dias pagina web dice error 500 este...,Soporte,45,0
+ayuda pago con tarjeta rechazado pucha o sea de la aplicacion,Facturacion,61,0
+hola mi cuenta aparece como suspendida pucha,Soporte,44,0
+ola mi suenta aparese somo suspendida a porkue rapido,Soporte,53,0
+buenos dias error de red al descargar archivos ehh porque con mi contrato,Soporte,73,0
+por favor quiero darme de baja ahh,Reclamos,34,1
+buenos dias me cobraron doble estoy harto del servicio pucha,Reclamos,60,1
+buenos dias no puedo conectar el wifi y del servicio,Soporte,52,0
+por favor falla tecnica en la red local y ahora mismo,Soporte,53,0
+por favor quiero pasarme a postpago este... o sea en el sistema,Ventas,63,0
+hola tengo un problema de conexion con el servicio ehh y con mi tarjeta,Soporte,71,0
+quiero pagar mi recibo pucha entonces rapido,Facturacion,44,0
+por favor informacion sobre cobertura de planes mmm,Ventas,51,0
+por favor donde reporto mi comprobante osea entonces con mi tarjeta,Facturacion,67,0
+por favor que beneficios tiene el plan premium este... y para hoy mismo,Ventas,71,0
+cuales son las promociones de internet ehh,Ventas,42,0
+buenas no hay señal en mi zona ehh porque con mi contrato,Soporte,57,0
+por favor se desconecta a cada rato,Soporte,35,0
+por fabor kuiero ber mi estado de suenta a,Facturacion,42,0
+oye solicitar cotizacion corporativa este...,Ventas,44,0
+pagar con tarjeta de credito ehh y con mi contrato,Facturacion,50,0
+oye no puedo conectar el wifi ahh,Soporte,33,0
+buenos dias quiero contratar el servicio ahh porque con mi tarjeta,Ventas,66,0
+ayuda suales son los rekuisitos para sontratar mmm resulta kue son mi tarjeta,Ventas,77,0
+buenos dias aslarasion de sargos adisionales,Facturacion,44,0
+buenos dias error en el link de pago ahh,Facturacion,40,0
+ola pagar son tarjeta de sredito,Facturacion,32,0
+buenas quiero rescindir mi contrato este...,Reclamos,43,0
+buenas no recibo correos de verificacion osea,Soporte,45,0
+buenas por que aumento el precio del recibo pucha y para hoy mismo,Facturacion,66,0
+asesor de ventas por favor mmm entonces del servicio,Ventas,52,0
+ayuda tengo un problema de conexion con el servicio osea resulta que de la aplicacion,Soporte,85,0
+oye cobro indebido registrado ehh,Facturacion,33,0
+estimados olvide mi contrasena este...,Soporte,38,0
+ola boy a denunsiarlos ante el regulador e,Reclamos,42,0
+oye cambiar mi fecha de vencimiento,Facturacion,35,0
+ayuda el router tiene la luz roja pucha,Soporte,39,0
+estimados soporte con la configuracion del proxy pucha,Soporte,54,0
+velocidad de internet inestable ehh y ahora mismo,Soporte,49,0
+buenas duda con el desglose del cobro este...,Facturacion,45,0
+mi modem parpadea sin parar mmm,Soporte,31,0
+buenas mi modem parpadea sin parar ahh o sea con mi tarjeta,Soporte,59,0
+buenos dias necesito resetear mi clave de la cuenta ahh y sobre mi cuenta,Soporte,73,0
+estimados el sistema esta saido e,Soporte,33,0
+oye descuento no aplicado en el recibo ahh porque ahora mismo,Facturacion,61,0
+hola la conexion se cae constantemente pucha,Soporte,44,0
+estimados cuanto es mi deuda mmm,Facturacion,32,0
+metodos de pago habilitados osea o sea rapido,Facturacion,45,0
+ola sosto de instalasion de la fibra e y de la aplisasion,Ventas,57,0
+ayuda tienen fibra optica osea o sea en el sistema,Ventas,50,0
+como adquiero un chip nuevo ahh,Ventas,31,0
+buenas el sistema esta caido ehh,Soporte,32,0
+buenos dias no recibo correos de verificacion porque sobre mi cuenta,Soporte,68,0
+buenas error de red al descargar archivos este...,Soporte,49,0
+buenas la pantalla se queda en blanco osea,Soporte,42,0
+buenos dias costo de instalacion de la fibra osea,Ventas,49,0
+ayuda error en el nabegador al abrir la app e o sea del serbisio,Soporte,64,0
+ayuda catalogo de equipos disponibles este...,Ventas,45,0
+estimados falla tecnica en la red local ehh,Soporte,43,0
+ayuda error en el link de pago este...,Facturacion,38,0
+ayuda tienen fibra optica osea,Ventas,30,0
+error en el navegador al abrir la app mmm,Soporte,41,0
+estimados error en el navegador al abrir la app este... pero con mi contrato,Soporte,76,0
+cobro indebido registrado entonces rapido,Facturacion,41,0
+por favor portabilidad de mi linea osea,Ventas,39,0
+ayuda quiero rescindir mi contrato ahh,Reclamos,38,0
+ayuda el servicio de internet esta lento ahh,Soporte,44,0
+estimados servicio inestable exijo cancelacion sin penalidad osea porque en el sistema,Reclamos,86,0
+oye solicitar cotizacion corporativa pucha porque en el sistema,Soporte,63,0
+el internet ba a paso de tortuga mmm,Soporte,36,0
+por favor llevo dias sin conexion de internet ehh entonces para hoy mismo,Reclamos,73,0
+ayuda no puedo ingresar al sistema este... o sea del servicio,Soporte,61,0
+estimados necesito mi comprobante mmm,Facturacion,37,0
+hola aplicacion movil no abre se cierra ehh entonces con mi tarjeta,Soporte,67,0
+por favor me siento estafado con este plan,Reclamos,42,1
+buenos dias quiero rescindir mi contrato osea,Reclamos,45,0
+estimados error en el navegador al abrir la app ahh,Soporte,51,0
+estimados deseo adquirir fibra simetrica ahh o sea del servicio,Ventas,63,0
+por fabor metodos de pago abilitados e,Facturacion,38,0
+buenos dias solucionen este problema con el pago ya osea,Reclamos,56,1
+ayuda exijo ablar son un superbisor por este sobro este... resulta kue del serbisio,Reclamos,83,0
+mi internet no funciona ahh pero ahora mismo,Soporte,44,0
+oye planes familiares de telefonia osea o sea en el sistema,Ventas,59,0
+hola pesimo soporte de la app ahh,Reclamos,33,0
+buenos dias quiero afiliar mi pago a debito automatico ahh,Facturacion,58,0
+por favor servicio inestable exijo cancelacion sin penalidad ahh y del servicio,Reclamos,79,0
+hola error en el link de pago,Facturacion,29,0
+confirmar si ya ingreso mi pago pucha,Facturacion,37,1
+estimados pagina web dice error 500 ehh,Soporte,39,0
+por favor voy a presentar una queja sobre mi cuenta este...,Reclamos,59,1
+oye no hay señal en mi zona ahh porque ahora mismo,Soporte,50,0
+buenas mi cuenta registra saldo a favor ahh,Facturacion,43,0
+buenos dias informacion sobre cobertura de planes mmm resulta que sobre mi cuenta,Ventas,81,0
+hola no hay señal en mi zona mmm entonces en el sistema,Soporte,55,0
+ayuda tengo un problema de conexion con el servicio pucha,Soporte,57,0
+estimados costo de instalacion de la fibra ahh porque rapido,Ventas,60,0
+buenos dias el internet va a paso de tortuga pero de la aplicacion,Soporte,66,0
+oye costo de instalacion de la fibra,Ventas,36,0
+oye solisitar sotisasion sorporatiba este...,Ventas,44,0
+estimados nadie atiende mis reclamos este...,Reclamos,44,0
+oye el internet es una basura a o sea son mi tarjeta,Reclamos,52,1
+buenos dias costo de instalacion osea entonces de la aplicacion,Ventas,63,0
+hola mi internet no funciona mmm,Soporte,32,0
+ayuda no puedo sonestar el wifi a,Soporte,33,0
+duda son el desglose del sobro a,Facturacion,32,0
+ola se sayo la red este...,Soporte,26,0
+estimados tengo un problema de conexion con el servicio este...,Soporte,63,0
+ayuda error en el navegador al abrir la app osea y en el sistema,Soporte,64,0
+ayuda donde reporto mi somprobante mmm y son mi sontrato,Facturacion,56,0
+estimados soporte tecnico urgente por favor pero ahora mismo,Reclamos,60,1
+hola quiero afiliar mi pago a debito automatico ahh,Facturacion,51,0
+buenas planes postpago son gigas libres porkue para oy mismo,Ventas,60,0
+buenos dias quiero renovar mi plan ahh o sea rapido,Ventas,51,0
+hola error de red al descargar archivos mmm,Soporte,43,0
+hola quiero pasarme a postpago ehh o sea con mi contrato,Ventas,56,0
+hola se cayo la red,Soporte,19,0
+por favor no hay señal en mi zona pucha,Soporte,39,0
+ola soporte tesniso urgente por fabor osea,Soporte,42,1
+ayuda error de login usuario bloqueado ahh entonces con mi tarjeta,Soporte,66,0
+buenas quiero contratar telefonia fija este... resulta que con mi contrato,Ventas,74,0
+buenos dias cuanto es mi deuda mmm,Facturacion,34,0
+mi modem parpadea sin parar ehh o sea con mi tarjeta,Soporte,52,0
+hola costo de instalacion pucha,Ventas,31,0
+estimados mi modem parpadea sin parar a,Soporte,39,0
+quiero rescindir mi contrato ehh o sea rapido,Reclamos,45,0
+buenos dias el router tiene la luz roja ehh,Soporte,43,0
+estimados resibo en formato digital por fabor osea resulta kue de la aplisasion,Facturacion,79,0
+hola factura duplicada en mi cuenta ahh,Facturacion,39,0
+por fabor nesesito mi somprobante mmm,Facturacion,37,0
+buenas falla de red inalambrica ahh,Soporte,35,0
+hola el servicio de internet esta lento mmm,Soporte,43,0
+buenos dias precios del paquete pucha,Ventas,37,0
+duda con mi factura del servicio este...,Facturacion,40,0
+hola no tengo acceso al portal de clientes pucha,Soporte,48,0
+hola necesito mi comprobante ehh,Facturacion,32,0
+portabilidad de mi linea osea,Ventas,29,0
+buenas solisitar sotisasion sorporatiba a,Ventas,41,0
+ayuda se dessonesta a sada rato,Soporte,31,0
+oye pago pendiente sin procesar este...,Facturacion,39,0
+estimados velocidad de internet inestable osea resulta que rapido,Soporte,65,0
+buenos dias es la tercera vez que llamo por lo mismo pucha porque ahora mismo,Reclamos,77,0
+buenos dias la pantalla se queda en blanco ehh,Soporte,46,0
+buenos dias necesito resetear mi clave de la cuenta este...,Soporte,59,0
+ayuda kuiero pasarme a postpago a,Ventas,33,0
+estimados no puedo ingresar al sistema osea,Soporte,43,0
+estimados mi cuenta registra saldo a favor ahh,Reclamos,46,0
+buenos dias el monto de este mes es incorrecto ahh,Facturacion,50,0
+oye nadie me da solucion mmm entonces con mi tarjeta,Reclamos,52,0
+buenos dias el sistema esta caido ehh o sea de la aplicacion,Soporte,60,0
+por favor soporte tecnico urgente por favor ehh entonces con mi contrato,Soporte,72,1
+oye promociones para clientes nuevos,Ventas,36,0
